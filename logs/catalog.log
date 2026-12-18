@@ -1,0 +1,13 @@
+2026-12-01 19:37:56,449 INFO trainhead.osm_extract: 47679 ways belong to hiking routes
+2026-12-01 19:38:03,325 INFO trainhead.osm_extract: read 242683 walkable ways, 152 stations, 11855 bus stops, 5469 destinations
+2026-12-01 19:38:03,463 INFO trainhead.dem: downloading https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E010_00_DEM/Copernicus_DSM_COG_10_N47_00_E010_00_DEM.tif
+2026-12-01 19:38:07,059 INFO trainhead.dem: downloading https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E011_00_DEM/Copernicus_DSM_COG_10_N47_00_E011_00_DEM.tif
+2026-12-01 19:38:09,030 INFO trainhead.dem: downloading https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E012_00_DEM/Copernicus_DSM_COG_10_N47_00_E012_00_DEM.tif
+2026-12-01 19:38:11,030 INFO trainhead.dem: downloading https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E013_00_DEM/Copernicus_DSM_COG_10_N47_00_E013_00_DEM.tif
+2026-12-01 19:38:17,169 INFO trainhead.graph: graph: 342799 vertices, 410741 edges
+2026-12-01 19:38:43,593 INFO trainhead.graph: routable: 404447 of 410741 edges
+2026-12-01 19:38:44,038 INFO trainhead.catalog: 1172 usable destinations
+2026-12-01 19:38:44,157 INFO trainhead.catalog: 147 usable stations, 172 bus stops
+2026-12-01 19:38:45,638 INFO trainhead.catalog: 9227 legs to 1058 destinations in 1s
+2026-12-01 19:38:48,685 INFO trainhead.catalog: 10249 candidate routes (2094 loop searches) in 5s
+2026-12-01 19:38:57,445 INFO trainhead: catalog: 2500 routes from 10249 candidates

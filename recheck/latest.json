@@ -1,0 +1,585 @@
+{
+ "changed": true,
+ "checks": [
+  {
+   "route_id": "kesselberg-pahohe-fahrenbergkopf-walchensee-herzogstandbahn-f78f92",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.175,
+    "flags": [
+     "snow at the top (8 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 15,
+    "cloud_mean": 83,
+    "temp_min": -5,
+    "temp_max": 1,
+    "freezing_level_min_m": 910,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.17",
+    "the 06:52 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "kesselberg-pahohe-martinskopf-walchensee-herzogstandbahn-ae0e23",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.177,
+    "flags": [
+     "snow at the top (8 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 15,
+    "cloud_mean": 82,
+    "temp_min": -5,
+    "temp_max": 1,
+    "freezing_level_min_m": 910,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.18",
+    "the 06:52 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bad-kohlgrub-stierkopf-unterammergau-c9c95a",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.281,
+    "flags": [
+     "snow at the top (6 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 37,
+    "cloud_mean": 79,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 930,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.28",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bad-heilbrunn-krauterpark-fachklinik-angerlkopf-hinterstallau-7c8a03",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.255,
+    "flags": [
+     "snow at the top (8 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 45,
+    "cloud_mean": 97,
+    "temp_min": -3,
+    "temp_max": 2,
+    "freezing_level_min_m": 870,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.26",
+    "the 06:52 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bad-kohlgrub-hinteres-hornle-unterammergau-eacd85",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.281,
+    "flags": [
+     "snow at the top (6 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 37,
+    "cloud_mean": 79,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 930,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.28",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bad-heilbrunn-krauterpark-fachklinik-berggasthof-blomberghaus-cafe-nirwana-d81f1f",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.252,
+    "flags": [
+     "snow at the top (8 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 45,
+    "cloud_mean": 99,
+    "temp_min": -3,
+    "temp_max": 2,
+    "freezing_level_min_m": 870,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.25",
+    "the 06:52 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "altenau-bay-riberg-unterammergau-d4cc96",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "snow at the top (6 cm)",
+     "finishes after sunset (16:24)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 37,
+    "cloud_mean": 79,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 930,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.46 to 0.00",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "klais-hoher-kranzberg-mittenwald-isarhorn-c0fba5",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.209,
+    "flags": [
+     "snow at the top (10 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 45,
+    "gust_max_kmh": 22,
+    "cloud_mean": 60,
+    "temp_min": -5,
+    "temp_max": 1,
+    "freezing_level_min_m": 820,
+    "snow_depth_top_m": 0.1
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "mittenwald-isarhorn-zunderweidkopf-mittenwald-isarhorn-fee150",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.157,
+    "flags": [
+     "snow at the top (9 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 28,
+    "gust_max_kmh": 17,
+    "cloud_mean": 95,
+    "temp_min": -6,
+    "temp_max": 0,
+    "freezing_level_min_m": 880,
+    "snow_depth_top_m": 0.09
+   },
+   "reasons": [
+    "weather score down from 0.81 to 0.16"
+   ]
+  },
+  {
+   "route_id": "bad-kohlgrub-stierkopf-unterammergau-c9c95a",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.264,
+    "flags": [
+     "snow at the top (6 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 37,
+    "cloud_mean": 91,
+    "temp_min": -4,
+    "temp_max": 1,
+    "freezing_level_min_m": 930,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.86 to 0.26",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "hammersbach-langenfelderkopf-kreuzeck-alpspitzbahn-73f5f6",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.302,
+    "flags": [
+     "snow at the top (7 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 5,
+    "gust_max_kmh": 26,
+    "cloud_mean": 65,
+    "temp_min": -6,
+    "temp_max": 3,
+    "freezing_level_min_m": 1050,
+    "snow_depth_top_m": 0.07
+   },
+   "reasons": [
+    "weather score down from 0.93 to 0.30",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+   "date": "2026-12-12",
+   "weather": {
+    "score": 0.309,
+    "flags": [
+     "snow at the top (7 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 20,
+    "cloud_mean": 60,
+    "temp_min": -1,
+    "temp_max": 1,
+    "freezing_level_min_m": 920,
+    "snow_depth_top_m": 0.07
+   },
+   "reasons": [
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "cafe-nirwana-blomberg-ostgipfel-bad-heilbrunn-krauterpark-fachklinik-27dbc0",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.053,
+    "flags": [
+     "gusts 80 km/h at the top",
+     "snow at the top (8 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.2,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 80,
+    "cloud_mean": 100,
+    "temp_min": 1,
+    "temp_max": 7,
+    "freezing_level_min_m": 1510,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.71 to 0.05",
+    "the 06:55 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bad-heilbrunn-krauterpark-fachklinik-angerlkopf-hinterstallau-7c8a03",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.063,
+    "flags": [
+     "gusts 72 km/h at the top",
+     "snow at the top (7 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.4,
+    "precip_prob_max": 98,
+    "gust_max_kmh": 72,
+    "cloud_mean": 100,
+    "temp_min": 0,
+    "temp_max": 5,
+    "freezing_level_min_m": 1460,
+    "snow_depth_top_m": 0.07
+   },
+   "reasons": [
+    "weather score down from 0.71 to 0.06",
+    "the 06:55 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bichl-enzenauer-kopf-hinterstallau-592fc4",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.123,
+    "flags": [
+     "gusts 67 km/h at the top",
+     "snow at the top (7 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.3,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 67,
+    "cloud_mean": 100,
+    "temp_min": 0,
+    "temp_max": 7,
+    "freezing_level_min_m": 1640,
+    "snow_depth_top_m": 0.07
+   },
+   "reasons": [
+    "weather score down from 0.78 to 0.12"
+   ]
+  },
+  {
+   "route_id": "ohlstadt-kleiner-illing-eschenlohe-eda0db",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "gusts 95 km/h at the top",
+     "snow at the top (8 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.7,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 95,
+    "cloud_mean": 100,
+    "temp_min": 2,
+    "temp_max": 8,
+    "freezing_level_min_m": 1610,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.63 to 0.00",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "eschenlohe-wagbichl-ohlstadt-d0e21e",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "1.1 mm rain",
+     "gusts 72 km/h at the top",
+     "snow at the top (6 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 1.1,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 72,
+    "cloud_mean": 100,
+    "temp_min": 2,
+    "temp_max": 8,
+    "freezing_level_min_m": 1600,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.63 to 0.00",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "kreuth-raineralm-leonhardstein-kreuth-klamm-f6d707",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.21,
+    "flags": [
+     "snow at the top (9 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.2,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 38,
+    "cloud_mean": 93,
+    "temp_min": -3,
+    "temp_max": 5,
+    "freezing_level_min_m": 1700,
+    "snow_depth_top_m": 0.09
+   },
+   "reasons": [
+    "weather score down from 0.42 to 0.21",
+    "the 06:55 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.353,
+    "flags": [
+     "2.9 mm rain"
+    ],
+    "storm": false,
+    "precip_mm": 2.9,
+    "precip_prob_max": 98,
+    "gust_max_kmh": 31,
+    "cloud_mean": 98,
+    "temp_min": 3,
+    "temp_max": 6,
+    "freezing_level_min_m": 1720,
+    "snow_depth_top_m": 0.05
+   },
+   "reasons": [
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "unterammergau-kircheck-unterammergau-bcaf48",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.353,
+    "flags": [
+     "2.9 mm rain"
+    ],
+    "storm": false,
+    "precip_mm": 2.9,
+    "precip_prob_max": 98,
+    "gust_max_kmh": 31,
+    "cloud_mean": 98,
+    "temp_min": 2,
+    "temp_max": 6,
+    "freezing_level_min_m": 1720,
+    "snow_depth_top_m": 0.05
+   },
+   "reasons": [
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "unterammergau-stierkopf-unterammergau-acf173",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.476,
+    "flags": [
+     "freezing level 1630 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.3,
+    "precip_prob_max": 65,
+    "gust_max_kmh": 52,
+    "cloud_mean": 100,
+    "temp_min": 0,
+    "temp_max": 6,
+    "freezing_level_min_m": 1630,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.85 to 0.48",
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "jachenau-post-staffel-backer-gde-jachenau-8f9587",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.25,
+    "flags": [
+     "snow at the top (8 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 28,
+    "cloud_mean": 100,
+    "temp_min": -1,
+    "temp_max": 6,
+    "freezing_level_min_m": 1740,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "weather score down from 0.62 to 0.25",
+    "the 08:55 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "kreuth-klamm-buchsteinhutte-kreuth-glashutte-hubertus-65ede3",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.226,
+    "flags": [
+     "snow at the top (9 cm)"
+    ],
+    "storm": false,
+    "precip_mm": 0.1,
+    "precip_prob_max": 100,
+    "gust_max_kmh": 32,
+    "cloud_mean": 100,
+    "temp_min": -3,
+    "temp_max": 5,
+    "freezing_level_min_m": 1650,
+    "snow_depth_top_m": 0.09
+   },
+   "reasons": [
+    "weather score down from 0.65 to 0.23"
+   ]
+  },
+  {
+   "route_id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.353,
+    "flags": [
+     "2.9 mm rain"
+    ],
+    "storm": false,
+    "precip_mm": 2.9,
+    "precip_prob_max": 98,
+    "gust_max_kmh": 31,
+    "cloud_mean": 98,
+    "temp_min": 3,
+    "temp_max": 6,
+    "freezing_level_min_m": 1720,
+    "snow_depth_top_m": 0.05
+   },
+   "reasons": [
+    "the 07:26 train is no longer in the timetable"
+   ]
+  },
+  {
+   "route_id": "bichl-schluchtenblick-klais-e700e3",
+   "date": "2026-12-13",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "1.6 mm rain",
+     "snow at the top (8 cm)",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 1.6,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 22,
+    "cloud_mean": 99,
+    "temp_min": 1,
+    "temp_max": 4,
+    "freezing_level_min_m": 1660,
+    "snow_depth_top_m": 0.08
+   },
+   "reasons": [
+    "the 07:26 train is no longer in the timetable"
+   ]
+  }
+ ],
+ "checked_at": "2026-12-18T19:23+01:00"
+}
