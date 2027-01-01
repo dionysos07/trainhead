@@ -1,0 +1,486 @@
+{
+ "changed": true,
+ "checks": [
+  {
+   "route_id": "winkl-cafe-winklstuberl-turkenkopfl-geitau-e91361",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.854,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 10,
+    "gust_max_kmh": 54,
+    "cloud_mean": 97,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 980,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "winkl-cafe-winklstuberl-breitenstein-geitau-108ebb",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.854,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 10,
+    "gust_max_kmh": 54,
+    "cloud_mean": 97,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 980,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "durnbach-breitensteinfensterl-geitau-f00714",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.855,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 8,
+    "gust_max_kmh": 55,
+    "cloud_mean": 97,
+    "temp_min": -3,
+    "temp_max": 3,
+    "freezing_level_min_m": 980,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "durnbach-rohnberg-schliersberg-wornsmuhl-c28c5c",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.855,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 8,
+    "gust_max_kmh": 53,
+    "cloud_mean": 96,
+    "temp_min": -3,
+    "temp_max": 3,
+    "freezing_level_min_m": 900,
+    "snow_depth_top_m": 0.0
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "cafe-nirwana-blomberg-ostgipfel-bad-heilbrunn-krauterpark-fachklinik-27dbc0",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.853,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 13,
+    "gust_max_kmh": 51,
+    "cloud_mean": 98,
+    "temp_min": -2,
+    "temp_max": 3,
+    "freezing_level_min_m": 960,
+    "snow_depth_top_m": 0.0
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "aschau-chiemgau-schwarzenberg-abzw-hochriesbahn-20c83a",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.85,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 5,
+    "gust_max_kmh": 57,
+    "cloud_mean": 100,
+    "temp_min": -2,
+    "temp_max": 3,
+    "freezing_level_min_m": 930,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "spitzingsattel-rokopf-albert-link-hutte-bc1248",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.854,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 13,
+    "cloud_mean": 97,
+    "temp_min": -4,
+    "temp_max": 1,
+    "freezing_level_min_m": 1010,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "spitzingsattel-stumpfling-fischhausen-neuhaus-45d295",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.853,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 3,
+    "gust_max_kmh": 29,
+    "cloud_mean": 98,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 980,
+    "snow_depth_top_m": 0.01
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "jachenau-post-staffel-backer-gde-jachenau-8f9587",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.856,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 10,
+    "gust_max_kmh": 22,
+    "cloud_mean": 96,
+    "temp_min": -4,
+    "temp_max": 2,
+    "freezing_level_min_m": 980,
+    "snow_depth_top_m": 0.0
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "entfelden-gasthaus-blaserwirt-wetterkreuz-seegatterl-winklmoosalmbahn-c667d5",
+   "date": "2027-01-02",
+   "weather": {
+    "score": 0.851,
+    "flags": [],
+    "storm": false,
+    "precip_mm": 0.0,
+    "precip_prob_max": 23,
+    "gust_max_kmh": 22,
+    "cloud_mean": 100,
+    "temp_min": -1,
+    "temp_max": 3,
+    "freezing_level_min_m": 1000,
+    "snow_depth_top_m": 0.03
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "kreuth-raineralm-leonhardstein-kreuth-klamm-f6d707",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "3.2 mm rain",
+     "snow at the top (6 cm)",
+     "freezing level 820 m, near or below the top",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 3.2,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 11,
+    "cloud_mean": 100,
+    "temp_min": -5,
+    "temp_max": -1,
+    "freezing_level_min_m": 820,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "weather score down from 0.30 to 0.00"
+   ]
+  },
+  {
+   "route_id": "ettal-klostergasthof-linderversickerung-ammerentstehung-linderhof-schlo-8380e8",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.05,
+    "flags": [
+     "2.0 mm rain",
+     "freezing level 760 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.0,
+    "precip_prob_max": 93,
+    "gust_max_kmh": 7,
+    "cloud_mean": 100,
+    "temp_min": -4,
+    "temp_max": -2,
+    "freezing_level_min_m": 760,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.45 to 0.05"
+   ]
+  },
+  {
+   "route_id": "kreuth-raineralm-einblick-kreuth-siebenhutten-4bd318",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "3.1 mm rain",
+     "freezing level 820 m, near or below the top",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 3.1,
+    "precip_prob_max": 95,
+    "gust_max_kmh": 17,
+    "cloud_mean": 100,
+    "temp_min": -4,
+    "temp_max": -1,
+    "freezing_level_min_m": 820,
+    "snow_depth_top_m": 0.05
+   },
+   "reasons": [
+    "weather score down from 0.30 to 0.00"
+   ]
+  },
+  {
+   "route_id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.05,
+    "flags": [
+     "2.5 mm rain",
+     "freezing level 720 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.5,
+    "precip_prob_max": 97,
+    "gust_max_kmh": 19,
+    "cloud_mean": 100,
+    "temp_min": -4,
+    "temp_max": -1,
+    "freezing_level_min_m": 720,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.33 to 0.05"
+   ]
+  },
+  {
+   "route_id": "unterammergau-kircheck-unterammergau-bcaf48",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.05,
+    "flags": [
+     "2.5 mm rain",
+     "freezing level 720 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.5,
+    "precip_prob_max": 97,
+    "gust_max_kmh": 19,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": -1,
+    "freezing_level_min_m": 720,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.33 to 0.05"
+   ]
+  },
+  {
+   "route_id": "unterammergau-rehbreinkopf-unterammergau-ded788",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "2.8 mm rain",
+     "freezing level 770 m, near or below the top",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.8,
+    "precip_prob_max": 99,
+    "gust_max_kmh": 32,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": -1,
+    "freezing_level_min_m": 770,
+    "snow_depth_top_m": 0.03
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "albert-link-hutte-obere-maxlraineralm-osterhofen-oberbayern-771196",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "3.0 mm rain",
+     "snow at the top (6 cm)",
+     "freezing level 810 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 3.0,
+    "precip_prob_max": 99,
+    "gust_max_kmh": 19,
+    "cloud_mean": 100,
+    "temp_min": -7,
+    "temp_max": -1,
+    "freezing_level_min_m": 810,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": []
+  },
+  {
+   "route_id": "hammersbach-agv-drehmoser-hutte-kreuzeck-alpspitzbahn-09df3c",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.0,
+    "flags": [
+     "2.7 mm rain",
+     "snow at the top (6 cm)",
+     "freezing level 740 m, near or below the top",
+     "fog at the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.7,
+    "precip_prob_max": 94,
+    "gust_max_kmh": 18,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": 0,
+    "freezing_level_min_m": 740,
+    "snow_depth_top_m": 0.06
+   },
+   "reasons": [
+    "outbound: RB64 (1002) not covered by the Deutschlandticket"
+   ]
+  },
+  {
+   "route_id": "bad-kohlgrub-zeitberg-oberammergau-14e57d",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.325,
+    "flags": [
+     "freezing level 770 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.9,
+    "precip_prob_max": 68,
+    "gust_max_kmh": 31,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": -2,
+    "freezing_level_min_m": 770,
+    "snow_depth_top_m": 0.02
+   },
+   "reasons": [
+    "weather score down from 0.80 to 0.33"
+   ]
+  },
+  {
+   "route_id": "bad-kohlgrub-wildeck-oberammergau-b4bbf2",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.325,
+    "flags": [
+     "freezing level 770 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 0.9,
+    "precip_prob_max": 68,
+    "gust_max_kmh": 31,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": -2,
+    "freezing_level_min_m": 770,
+    "snow_depth_top_m": 0.02
+   },
+   "reasons": [
+    "weather score down from 0.80 to 0.33"
+   ]
+  },
+  {
+   "route_id": "altenau-bay-sonneneck-oberammergau-841576",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.25,
+    "flags": [
+     "1.2 mm rain",
+     "freezing level 770 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 1.2,
+    "precip_prob_max": 78,
+    "gust_max_kmh": 32,
+    "cloud_mean": 100,
+    "temp_min": -6,
+    "temp_max": -1,
+    "freezing_level_min_m": 770,
+    "snow_depth_top_m": 0.02
+   },
+   "reasons": [
+    "weather score down from 0.47 to 0.25"
+   ]
+  },
+  {
+   "route_id": "ettal-klostergasthof-linderversickerung-ammerentstehung-linderhof-schlo-8380e8",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.05,
+    "flags": [
+     "2.0 mm rain",
+     "freezing level 760 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.0,
+    "precip_prob_max": 93,
+    "gust_max_kmh": 7,
+    "cloud_mean": 100,
+    "temp_min": -4,
+    "temp_max": -2,
+    "freezing_level_min_m": 760,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.45 to 0.05"
+   ]
+  },
+  {
+   "route_id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+   "date": "2027-01-03",
+   "weather": {
+    "score": 0.05,
+    "flags": [
+     "2.5 mm rain",
+     "freezing level 720 m, near or below the top"
+    ],
+    "storm": false,
+    "precip_mm": 2.5,
+    "precip_prob_max": 97,
+    "gust_max_kmh": 19,
+    "cloud_mean": 100,
+    "temp_min": -4,
+    "temp_max": -1,
+    "freezing_level_min_m": 720,
+    "snow_depth_top_m": 0.04
+   },
+   "reasons": [
+    "weather score down from 0.33 to 0.05"
+   ]
+  }
+ ],
+ "checked_at": "2027-01-01T22:00+01:00"
+}

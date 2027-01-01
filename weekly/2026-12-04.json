@@ -1,0 +1,5450 @@
+{
+ "generated_at": "2026-12-04T09:23+01:00",
+ "home": {
+  "name": "München Hbf",
+  "id": "at-Railway-Current-Reference-Data-2026_de:09162:100:11:11",
+  "lat": 48.13988,
+  "lon": 11.557491
+ },
+ "days": {
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "weekday": "saturday",
+   "hikes": [
+    {
+     "route": {
+      "id": "kesselberg-pahohe-fahrenbergkopf-walchensee-herzogstandbahn-f78f92",
+      "name": "Kesselberg, Paßhöhe → Fahrenbergkopf (1627 m) → Walchensee, Herzogstandbahn",
+      "type": "traverse",
+      "distance_km": 8.4,
+      "ascent_m": 737,
+      "descent_m": 813,
+      "max_ele_m": 1619,
+      "din_min": 308,
+      "run_min": 111,
+      "max_sac": 3,
+      "t3_km": 0.32,
+      "marked_share": 0.69,
+      "unpaved_share": 0.99,
+      "road_km": 0.05,
+      "score": 0.9025,
+      "start": "Kesselberg, Paßhöhe",
+      "start_mode": "bus",
+      "end": "Walchensee, Herzogstandbahn",
+      "end_mode": "bus",
+      "target": {
+       "name": "Fahrenbergkopf",
+       "kind": "peak",
+       "ele": 1627
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.984,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 10,
+      "cloud_mean": 11,
+      "temp_min": -5,
+      "temp_max": 2,
+      "freezing_level_min_m": 2435,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-05T06:52:00+01:00",
+      "arr": "2026-12-05T08:33:00+01:00",
+      "duration_min": 101,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB65 (59505)",
+        "from": "München Hbf",
+        "to": "Tutzing",
+        "dep": "06:58",
+        "arr": "07:26",
+        "headsign": "Weilheim",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59615)",
+        "from": "Tutzing",
+        "to": "Kochel",
+        "dep": "07:31",
+        "arr": "08:08",
+        "headsign": "Kochel",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Kochel",
+        "to": "Kesselberg Paßhöhe",
+        "dep": "08:18",
+        "arr": "08:32",
+        "headsign": "Walchensee, Herzogstandbahn",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T06:51:00+01:00",
+       "arr": "2026-12-05T08:33:00+01:00",
+       "duration_min": 102,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59615)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "06:58",
+         "arr": "08:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "08:18",
+         "arr": "08:32",
+         "headsign": "Walchensee, Herzogstandbahn",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T07:52:00+01:00",
+       "arr": "2026-12-05T09:33:00+01:00",
+       "duration_min": 101,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "09:18",
+         "arr": "09:32",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:43",
+     "expected_finish": "14:37",
+     "suggested_return": {
+      "dep": "2026-12-05T15:02:00+01:00",
+      "arr": "2026-12-05T17:06:00+01:00",
+      "duration_min": 124,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "15:03",
+        "arr": "15:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59626)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "15:45",
+        "arr": "17:00",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T19:02:00+01:00",
+      "arr": "2026-12-05T21:08:00+01:00",
+      "duration_min": 126,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "19:03",
+        "arr": "19:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59638)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "19:45",
+        "arr": "21:01",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 264,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 225,
+     "rank_score": 0.6431
+    },
+    {
+     "route": {
+      "id": "kesselberg-pahohe-martinskopf-walchensee-herzogstandbahn-ae0e23",
+      "name": "Kesselberg, Paßhöhe → Martinskopf (1676 m) → Walchensee, Herzogstandbahn",
+      "type": "traverse",
+      "distance_km": 9.7,
+      "ascent_m": 794,
+      "descent_m": 870,
+      "max_ele_m": 1664,
+      "din_min": 336,
+      "run_min": 123,
+      "max_sac": 3,
+      "t3_km": 0.32,
+      "marked_share": 0.65,
+      "unpaved_share": 0.99,
+      "road_km": 0.05,
+      "score": 0.897,
+      "start": "Kesselberg, Paßhöhe",
+      "start_mode": "bus",
+      "end": "Walchensee, Herzogstandbahn",
+      "end_mode": "bus",
+      "target": {
+       "name": "Martinskopf",
+       "kind": "peak",
+       "ele": 1676
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.986,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 10,
+      "cloud_mean": 10,
+      "temp_min": -5,
+      "temp_max": 2,
+      "freezing_level_min_m": 2435,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-05T06:52:00+01:00",
+      "arr": "2026-12-05T08:33:00+01:00",
+      "duration_min": 101,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB65 (59505)",
+        "from": "München Hbf",
+        "to": "Tutzing",
+        "dep": "06:58",
+        "arr": "07:26",
+        "headsign": "Weilheim",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59615)",
+        "from": "Tutzing",
+        "to": "Kochel",
+        "dep": "07:31",
+        "arr": "08:08",
+        "headsign": "Kochel",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Kochel",
+        "to": "Kesselberg Paßhöhe",
+        "dep": "08:18",
+        "arr": "08:32",
+        "headsign": "Walchensee, Herzogstandbahn",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T06:51:00+01:00",
+       "arr": "2026-12-05T08:33:00+01:00",
+       "duration_min": 102,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59615)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "06:58",
+         "arr": "08:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "08:18",
+         "arr": "08:32",
+         "headsign": "Walchensee, Herzogstandbahn",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T07:52:00+01:00",
+       "arr": "2026-12-05T09:33:00+01:00",
+       "duration_min": 101,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "09:18",
+         "arr": "09:32",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:43",
+     "expected_finish": "15:09",
+     "suggested_return": {
+      "dep": "2026-12-05T16:02:00+01:00",
+      "arr": "2026-12-05T18:06:00+01:00",
+      "duration_min": 124,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "16:03",
+        "arr": "16:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59628)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "16:45",
+        "arr": "18:00",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T19:02:00+01:00",
+      "arr": "2026-12-05T21:08:00+01:00",
+      "duration_min": 126,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "19:03",
+        "arr": "19:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59638)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "19:45",
+        "arr": "21:01",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 232,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 225,
+     "rank_score": 0.6388
+    },
+    {
+     "route": {
+      "id": "albert-link-hutte-taubenstein-osterhofen-oberbayern-ee031e",
+      "name": "Albert-Link-Hütte → Taubenstein (1693 m) → Osterhofen (Oberbayern)",
+      "type": "traverse",
+      "distance_km": 13.4,
+      "ascent_m": 654,
+      "descent_m": 900,
+      "max_ele_m": 1665,
+      "din_min": 339,
+      "run_min": 139,
+      "max_sac": 3,
+      "t3_km": 0.14,
+      "marked_share": 0.95,
+      "unpaved_share": 0.73,
+      "road_km": 0.74,
+      "score": 0.8898,
+      "start": "Albert-Link-Hütte",
+      "start_mode": "bus",
+      "end": "Osterhofen (Oberbayern)",
+      "end_mode": "rail",
+      "target": {
+       "name": "Taubenstein",
+       "kind": "peak",
+       "ele": 1693
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.992,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 9,
+      "cloud_mean": 5,
+      "temp_min": -7,
+      "temp_max": 4,
+      "freezing_level_min_m": 2430,
+      "snow_depth_top_m": 0.04
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:22:00+01:00",
+      "arr": "2026-12-05T09:06:00+01:00",
+      "duration_min": 104,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsee, Kirche",
+        "dep": "08:31",
+        "arr": "08:54",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T07:55:00+01:00",
+       "arr": "2026-12-05T09:32:00+01:00",
+       "duration_min": 97,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "09:01",
+         "arr": "09:20",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T08:22:00+01:00",
+       "arr": "2026-12-05T10:02:00+01:00",
+       "duration_min": 100,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "09:31",
+         "arr": "09:50",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:16",
+     "expected_finish": "15:45",
+     "suggested_return": {
+      "dep": "2026-12-05T16:05:00+01:00",
+      "arr": "2026-12-05T17:38:00+01:00",
+      "duration_min": 93,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Osterhofen (Oberbay)",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:06",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T20:34:00+01:00",
+      "arr": "2026-12-05T22:04:00+01:00",
+      "duration_min": 90,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Osterhofen (Oberbay)",
+        "to": "München Hbf",
+        "dep": "20:35",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 288,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 197,
+     "rank_score": 0.6352
+    },
+    {
+     "route": {
+      "id": "kreuth-siebenhutten-graseckwand-kreuth-klamm-3617e5",
+      "name": "Kreuth, Siebenhütten → Graseckwand (1400 m) → Kreuth, Klamm",
+      "type": "traverse",
+      "distance_km": 9.9,
+      "ascent_m": 641,
+      "descent_m": 620,
+      "max_ele_m": 1378,
+      "din_min": 277,
+      "run_min": 114,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.91,
+      "unpaved_share": 0.99,
+      "road_km": 0.16,
+      "score": 0.8806,
+      "start": "Kreuth, Siebenhütten",
+      "start_mode": "bus",
+      "end": "Kreuth, Klamm",
+      "end_mode": "bus",
+      "target": {
+       "name": "Graseckwand",
+       "kind": "peak",
+       "ele": 1400
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 8,
+      "cloud_mean": 0,
+      "temp_min": -4,
+      "temp_max": 4,
+      "freezing_level_min_m": 2452,
+      "snow_depth_top_m": 0.03
+     },
+     "outbound": {
+      "dep": "2026-12-05T06:56:00+01:00",
+      "arr": "2026-12-05T09:06:00+01:00",
+      "duration_min": 130,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S1",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:02",
+        "arr": "07:04",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86953)",
+        "from": "Donnersbergerbrücke",
+        "to": "Tegernsee",
+        "dep": "07:06",
+        "arr": "08:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Tegernsee",
+        "to": "Wildbad Kreuth",
+        "dep": "08:17",
+        "arr": "08:52",
+        "headsign": "Wildbad Kreuth",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T06:55:00+01:00",
+       "arr": "2026-12-05T09:06:00+01:00",
+       "duration_min": 131,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86953)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "07:02",
+         "arr": "08:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Wildbad Kreuth",
+         "dep": "08:17",
+         "arr": "08:52",
+         "headsign": "Wildbad Kreuth",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T07:55:00+01:00",
+       "arr": "2026-12-05T09:55:00+01:00",
+       "duration_min": 120,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86957)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "08:02",
+         "arr": "09:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Siebenhütten",
+         "dep": "09:17",
+         "arr": "09:54",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:16",
+     "expected_finish": "14:34",
+     "suggested_return": {
+      "dep": "2026-12-05T15:56:00+01:00",
+      "arr": "2026-12-05T18:04:00+01:00",
+      "duration_min": 128,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Klamm",
+        "to": "Tegernsee",
+        "dep": "15:57",
+        "arr": "16:37",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86996)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "16:52",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T18:13:00+01:00",
+      "arr": "2026-12-05T20:02:00+01:00",
+      "duration_min": 109,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Klamm",
+        "to": "Tegernsee",
+        "dep": "18:14",
+        "arr": "18:41",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87028)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "18:52",
+        "arr": "19:55",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 218,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 258,
+     "rank_score": 0.6306
+    },
+    {
+     "route": {
+      "id": "enterrottach-mautstelle-bodenschneid-spitzingsattel-a1e219",
+      "name": "Enterrottach, Mautstelle → Bodenschneid (1669 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 8.8,
+      "ascent_m": 857,
+      "descent_m": 529,
+      "max_ele_m": 1652,
+      "din_min": 301,
+      "run_min": 121,
+      "max_sac": 3,
+      "t3_km": 1.08,
+      "marked_share": 0.91,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9293,
+      "start": "Enterrottach, Mautstelle",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Bodenschneid",
+       "kind": "peak",
+       "ele": 1669
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.9,
+      "flags": [
+       "fog at the top"
+      ],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 17,
+      "cloud_mean": 0,
+      "temp_min": -5,
+      "temp_max": 4,
+      "freezing_level_min_m": 2470,
+      "snow_depth_top_m": 0.03
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:55:00+01:00",
+      "arr": "2026-12-05T09:45:00+01:00",
+      "duration_min": 110,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Tegernsee",
+        "to": "Enterrottach, Mautstelle",
+        "dep": "09:21",
+        "arr": "09:44",
+        "headsign": "Sutten, Moni-Alm",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T08:55:00+01:00",
+       "arr": "2026-12-05T10:45:00+01:00",
+       "duration_min": 110,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "10:12",
+         "arr": "10:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "10:35",
+         "arr": "10:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T11:56:00+01:00",
+       "arr": "2026-12-05T13:45:00+01:00",
+       "duration_min": 109,
+       "transfers": 3,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "12:02",
+         "arr": "12:04",
+         "headsign": "Flughafen München",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86973)",
+         "from": "Donnersbergerbrücke",
+         "to": "Tegernsee",
+         "dep": "12:06",
+         "arr": "13:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "13:12",
+         "arr": "13:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "13:35",
+         "arr": "13:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:55",
+     "expected_finish": "15:41",
+     "suggested_return": {
+      "dep": "2026-12-05T16:01:00+01:00",
+      "arr": "2026-12-05T17:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "16:02",
+        "arr": "16:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:30",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T18:01:00+01:00",
+      "arr": "2026-12-05T19:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 139,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 207,
+     "rank_score": 0.6189
+    },
+    {
+     "route": {
+      "id": "osterhofen-oberbayern-seebergkopf-bayrischzell-ecd1bf",
+      "name": "Osterhofen (Oberbayern) → Seebergkopf (1538 m) → Bayrischzell",
+      "type": "traverse",
+      "distance_km": 13.0,
+      "ascent_m": 770,
+      "descent_m": 774,
+      "max_ele_m": 1532,
+      "din_min": 345,
+      "run_min": 145,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.91,
+      "unpaved_share": 0.89,
+      "road_km": 0.82,
+      "score": 0.8589,
+      "start": "Osterhofen (Oberbayern)",
+      "start_mode": "rail",
+      "end": "Bayrischzell",
+      "end_mode": "rail",
+      "target": {
+       "name": "Seebergkopf",
+       "kind": "peak",
+       "ele": 1538
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 7,
+      "cloud_mean": 0,
+      "temp_min": -5,
+      "temp_max": 3,
+      "freezing_level_min_m": 2430,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:22:00+01:00",
+      "arr": "2026-12-05T08:53:00+01:00",
+      "duration_min": 91,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Osterhofen (Oberbay)",
+        "dep": "07:29",
+        "arr": "08:52",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T08:22:00+01:00",
+       "arr": "2026-12-05T09:53:00+01:00",
+       "duration_min": 91,
+       "transfers": 0,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "08:29",
+         "arr": "09:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T09:22:00+01:00",
+       "arr": "2026-12-05T10:53:00+01:00",
+       "duration_min": 91,
+       "transfers": 0,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77363)",
+         "from": "München Hbf",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "09:29",
+         "arr": "10:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:03",
+     "expected_finish": "15:39",
+     "suggested_return": {
+      "dep": "2026-12-05T16:02:00+01:00",
+      "arr": "2026-12-05T17:38:00+01:00",
+      "duration_min": 96,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Bayrischzell",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:03",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T20:31:00+01:00",
+      "arr": "2026-12-05T22:04:00+01:00",
+      "duration_min": 93,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Bayrischzell",
+        "to": "München Hbf",
+        "dep": "20:32",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 291,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 187,
+     "rank_score": 0.6089
+    },
+    {
+     "route": {
+      "id": "albert-link-hutte-stumpfling-spitzingsattel-d720f0",
+      "name": "Albert-Link-Hütte → Stümpfling (1506 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 9.7,
+      "ascent_m": 613,
+      "descent_m": 527,
+      "max_ele_m": 1504,
+      "din_min": 259,
+      "run_min": 111,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.89,
+      "unpaved_share": 0.96,
+      "road_km": 0.12,
+      "score": 0.888,
+      "start": "Albert-Link-Hütte",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Stümpfling",
+       "kind": "peak",
+       "ele": 1506
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.9,
+      "flags": [
+       "fog at the top"
+      ],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 17,
+      "cloud_mean": 0,
+      "temp_min": -4,
+      "temp_max": 3,
+      "freezing_level_min_m": 2480,
+      "snow_depth_top_m": 0.03
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:22:00+01:00",
+      "arr": "2026-12-05T09:06:00+01:00",
+      "duration_min": 104,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsee, Kirche",
+        "dep": "08:31",
+        "arr": "08:54",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T07:55:00+01:00",
+       "arr": "2026-12-05T09:32:00+01:00",
+       "duration_min": 97,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "09:01",
+         "arr": "09:20",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T08:22:00+01:00",
+       "arr": "2026-12-05T10:02:00+01:00",
+       "duration_min": 100,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "09:31",
+         "arr": "09:50",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:16",
+     "expected_finish": "14:13",
+     "suggested_return": {
+      "dep": "2026-12-05T15:01:00+01:00",
+      "arr": "2026-12-05T16:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "15:02",
+        "arr": "15:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77390)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "15:30",
+        "arr": "16:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "16:30",
+        "arr": "16:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T18:01:00+01:00",
+      "arr": "2026-12-05T19:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 227,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 201,
+     "rank_score": 0.5803
+    },
+    {
+     "route": {
+      "id": "kreuth-klamm-schildenstein-kreuth-siebenhutten-00774c",
+      "name": "Kreuth, Klamm → Schildenstein (1613 m) → Kreuth, Siebenhütten",
+      "type": "traverse",
+      "distance_km": 12.1,
+      "ascent_m": 826,
+      "descent_m": 851,
+      "max_ele_m": 1591,
+      "din_min": 358,
+      "run_min": 142,
+      "max_sac": 3,
+      "t3_km": 0.27,
+      "marked_share": 0.88,
+      "unpaved_share": 0.99,
+      "road_km": 0.16,
+      "score": 0.8726,
+      "start": "Kreuth, Klamm",
+      "start_mode": "bus",
+      "end": "Kreuth, Siebenhütten",
+      "end_mode": "bus",
+      "target": {
+       "name": "Schildenstein",
+       "kind": "peak",
+       "ele": 1613
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.6,
+      "flags": [
+       "finishes after sunset (16:22)"
+      ],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 8,
+      "cloud_mean": 0,
+      "temp_min": -4,
+      "temp_max": 4,
+      "freezing_level_min_m": 2470,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:55:00+01:00",
+      "arr": "2026-12-05T09:56:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Tegernsee",
+        "to": "Kreuth, Klamm",
+        "dep": "09:17",
+        "arr": "09:55",
+        "headsign": "Kreuth, Klamm",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T08:55:00+01:00",
+       "arr": "2026-12-05T10:56:00+01:00",
+       "duration_min": 121,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Klamm",
+         "dep": "10:17",
+         "arr": "10:55",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T13:56:00+01:00",
+       "arr": "2026-12-05T15:56:00+01:00",
+       "duration_min": 120,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "14:02",
+         "arr": "14:04",
+         "headsign": "Flughafen München",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86977)",
+         "from": "Donnersbergerbrücke",
+         "to": "Tegernsee",
+         "dep": "14:06",
+         "arr": "15:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Klamm",
+         "dep": "15:17",
+         "arr": "15:55",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:06",
+     "expected_finish": "16:57",
+     "suggested_return": {
+      "dep": "2026-12-05T18:14:00+01:00",
+      "arr": "2026-12-05T20:02:00+01:00",
+      "duration_min": 108,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Siebenhütten",
+        "to": "Tegernsee",
+        "dep": "18:15",
+        "arr": "18:41",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87028)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "18:52",
+        "arr": "19:55",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T18:33:00+01:00",
+      "arr": "2026-12-05T20:38:00+01:00",
+      "duration_min": 125,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Wildbad Kreuth",
+        "to": "Tegernsee",
+        "dep": "18:47",
+        "arr": "19:10",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87030)",
+        "from": "Tegernsee",
+        "to": "Donnersbergerbrücke",
+        "dep": "19:22",
+        "arr": "20:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "20:30",
+        "arr": "20:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 95,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 229,
+     "rank_score": 0.3957
+    }
+   ],
+   "runs": [
+    {
+     "route": {
+      "id": "spitzingsattel-rokopf-albert-link-hutte-bc1248",
+      "name": "Spitzingsattel → Roßkopf (1579 m) → Albert-Link-Hütte",
+      "type": "traverse",
+      "distance_km": 10.5,
+      "ascent_m": 711,
+      "descent_m": 800,
+      "max_ele_m": 1571,
+      "din_min": 317,
+      "run_min": 123,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.8,
+      "unpaved_share": 0.96,
+      "road_km": 0.12,
+      "score": 0.8997,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Albert-Link-Hütte",
+      "end_mode": "bus",
+      "target": {
+       "name": "Roßkopf",
+       "kind": "peak",
+       "ele": 1579
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 9,
+      "cloud_mean": 0,
+      "temp_min": -7,
+      "temp_max": 2,
+      "freezing_level_min_m": 2450,
+      "snow_depth_top_m": 0.04
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:22:00+01:00",
+      "arr": "2026-12-05T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T07:55:00+01:00",
+       "arr": "2026-12-05T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T08:22:00+01:00",
+       "arr": "2026-12-05T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "11:15",
+     "suggested_return": {
+      "dep": "2026-12-05T11:48:00+01:00",
+      "arr": "2026-12-05T13:38:00+01:00",
+      "duration_min": 110,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "12:00",
+        "arr": "12:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:30",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T17:48:00+01:00",
+      "arr": "2026-12-05T19:38:00+01:00",
+      "duration_min": 110,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "18:00",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 392,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 198,
+     "rank_score": 0.6497
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-stumpfling-fischhausen-neuhaus-45d295",
+      "name": "Spitzingsattel → Stümpfling (1506 m) → Fischhausen-Neuhaus",
+      "type": "traverse",
+      "distance_km": 11.6,
+      "ascent_m": 507,
+      "descent_m": 838,
+      "max_ele_m": 1504,
+      "din_min": 289,
+      "run_min": 117,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.95,
+      "unpaved_share": 0.94,
+      "road_km": 0.54,
+      "score": 0.8982,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Fischhausen-Neuhaus",
+      "end_mode": "rail",
+      "target": {
+       "name": "Stümpfling",
+       "kind": "peak",
+       "ele": 1506
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 17,
+      "cloud_mean": 0,
+      "temp_min": -4,
+      "temp_max": 3,
+      "freezing_level_min_m": 2490,
+      "snow_depth_top_m": 0.03
+     },
+     "outbound": {
+      "dep": "2026-12-05T07:22:00+01:00",
+      "arr": "2026-12-05T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T07:55:00+01:00",
+       "arr": "2026-12-05T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T08:22:00+01:00",
+       "arr": "2026-12-05T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "11:08",
+     "suggested_return": {
+      "dep": "2026-12-05T12:18:00+01:00",
+      "arr": "2026-12-05T13:38:00+01:00",
+      "duration_min": 80,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Fischhausen-Neuhaus",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:20",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T20:47:00+01:00",
+      "arr": "2026-12-05T22:04:00+01:00",
+      "duration_min": 77,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Fischhausen-Neuhaus",
+        "to": "München Hbf",
+        "dep": "20:49",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 578,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 168,
+     "rank_score": 0.6482
+    },
+    {
+     "route": {
+      "id": "jachenau-post-staffel-backer-gde-jachenau-8f9587",
+      "name": "Jachenau, Post → Staffel (1532 m) → Bäcker (Gde. Jachenau)",
+      "type": "traverse",
+      "distance_km": 10.6,
+      "ascent_m": 771,
+      "descent_m": 803,
+      "max_ele_m": 1522,
+      "din_min": 330,
+      "run_min": 128,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.97,
+      "unpaved_share": 0.88,
+      "road_km": 1.01,
+      "score": 0.8757,
+      "start": "Jachenau, Post",
+      "start_mode": "bus",
+      "end": "Bäcker (Gde. Jachenau)",
+      "end_mode": "bus",
+      "target": {
+       "name": "Staffel",
+       "kind": "peak",
+       "ele": 1532
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 9,
+      "cloud_mean": 0,
+      "temp_min": -3,
+      "temp_max": 5,
+      "freezing_level_min_m": 2485,
+      "snow_depth_top_m": 0.01
+     },
+     "outbound": {
+      "dep": "2026-12-05T08:55:00+01:00",
+      "arr": "2026-12-05T10:47:00+01:00",
+      "duration_min": 112,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB56 (86861)",
+        "from": "München Hbf",
+        "to": "Lenggries",
+        "dep": "09:02",
+        "arr": "10:11",
+        "headsign": "Lenggries",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "395",
+        "from": "Lenggries",
+        "to": "Jachenau, Post",
+        "dep": "10:17",
+        "arr": "10:46",
+        "headsign": "Jachenau, Post",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-05T13:56:00+01:00",
+       "arr": "2026-12-05T16:00:00+01:00",
+       "duration_min": 124,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "14:02",
+         "arr": "14:04",
+         "headsign": "Flughafen München",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB56 (86877)",
+         "from": "Donnersbergerbrücke",
+         "to": "Lenggries",
+         "dep": "14:06",
+         "arr": "15:11",
+         "headsign": "Lenggries",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "395",
+         "from": "Lenggries",
+         "to": "Jachenau, Post",
+         "dep": "15:35",
+         "arr": "15:59",
+         "headsign": "Jachenau, Mühle",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-05T13:55:00+01:00",
+       "arr": "2026-12-05T16:00:00+01:00",
+       "duration_min": 125,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB56 (86877)",
+         "from": "München Hbf",
+         "to": "Lenggries",
+         "dep": "14:02",
+         "arr": "15:11",
+         "headsign": "Lenggries",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "395",
+         "from": "Lenggries",
+         "to": "Jachenau, Post",
+         "dep": "15:35",
+         "arr": "15:59",
+         "headsign": "Jachenau, Mühle",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:57",
+     "expected_finish": "13:17",
+     "suggested_return": {
+      "dep": "2026-12-05T16:12:00+01:00",
+      "arr": "2026-12-05T18:04:00+01:00",
+      "duration_min": 112,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "395",
+        "from": "Bäcker (Gem. Jachenau)",
+        "to": "Lenggries",
+        "dep": "16:13",
+        "arr": "16:40",
+        "headsign": "Lenggries",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB56 (86896)",
+        "from": "Lenggries",
+        "to": "München Hbf",
+        "dep": "16:47",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-05T16:12:00+01:00",
+      "arr": "2026-12-05T18:04:00+01:00",
+      "duration_min": 112,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "395",
+        "from": "Bäcker (Gem. Jachenau)",
+        "to": "Lenggries",
+        "dep": "16:13",
+        "arr": "16:40",
+        "headsign": "Lenggries",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB56 (86896)",
+        "from": "Lenggries",
+        "to": "München Hbf",
+        "dep": "16:47",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 174,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 224,
+     "rank_score": 0.6257
+    }
+   ],
+   "fallbacks": []
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "weekday": "sunday",
+   "hikes": [
+    {
+     "route": {
+      "id": "enterrottach-mautstelle-bodenschneid-spitzingsattel-a1e219",
+      "name": "Enterrottach, Mautstelle → Bodenschneid (1669 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 8.8,
+      "ascent_m": 857,
+      "descent_m": 529,
+      "max_ele_m": 1652,
+      "din_min": 301,
+      "run_min": 121,
+      "max_sac": 3,
+      "t3_km": 1.08,
+      "marked_share": 0.91,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9293,
+      "start": "Enterrottach, Mautstelle",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Bodenschneid",
+       "kind": "peak",
+       "ele": 1669
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.992,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 16,
+      "cloud_mean": 6,
+      "temp_min": -7,
+      "temp_max": 4,
+      "freezing_level_min_m": 2450,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:55:00+01:00",
+      "arr": "2026-12-06T09:45:00+01:00",
+      "duration_min": 110,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Tegernsee",
+        "to": "Enterrottach, Mautstelle",
+        "dep": "09:21",
+        "arr": "09:44",
+        "headsign": "Sutten, Moni-Alm",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T08:55:00+01:00",
+       "arr": "2026-12-06T10:45:00+01:00",
+       "duration_min": 110,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "10:12",
+         "arr": "10:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "10:35",
+         "arr": "10:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T11:56:00+01:00",
+       "arr": "2026-12-06T13:45:00+01:00",
+       "duration_min": 109,
+       "transfers": 3,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "12:02",
+         "arr": "12:04",
+         "headsign": "Flughafen München",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86973)",
+         "from": "Donnersbergerbrücke",
+         "to": "Tegernsee",
+         "dep": "12:06",
+         "arr": "13:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "13:12",
+         "arr": "13:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "13:35",
+         "arr": "13:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:55",
+     "expected_finish": "15:41",
+     "suggested_return": {
+      "dep": "2026-12-06T16:01:00+01:00",
+      "arr": "2026-12-06T17:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "16:02",
+        "arr": "16:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:30",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:01:00+01:00",
+      "arr": "2026-12-06T19:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "München Hbf",
+        "dep": "18:30",
+        "arr": "19:32",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 139,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 207,
+     "rank_score": 0.6745
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-stumpfling-enterrottach-mautstelle-5e765c",
+      "name": "Spitzingsattel → Stümpfling (1506 m) → Enterrottach, Mautstelle",
+      "type": "traverse",
+      "distance_km": 10.7,
+      "ascent_m": 695,
+      "descent_m": 1024,
+      "max_ele_m": 1652,
+      "din_min": 342,
+      "run_min": 124,
+      "max_sac": 3,
+      "t3_km": 1.23,
+      "marked_share": 0.98,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9186,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Enterrottach, Mautstelle",
+      "end_mode": "bus",
+      "target": {
+       "name": "Stümpfling",
+       "kind": "peak",
+       "ele": 1506
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.992,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 16,
+      "cloud_mean": 6,
+      "temp_min": -7,
+      "temp_max": 4,
+      "freezing_level_min_m": 2450,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:22:00+01:00",
+      "arr": "2026-12-06T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T07:55:00+01:00",
+       "arr": "2026-12-06T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T08:22:00+01:00",
+       "arr": "2026-12-06T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "15:33",
+     "suggested_return": {
+      "dep": "2026-12-06T16:07:00+01:00",
+      "arr": "2026-12-06T18:04:00+01:00",
+      "duration_min": 117,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Rottach-Egern, Rathaus",
+        "dep": "16:08",
+        "arr": "16:18",
+        "headsign": "Rottach-Egern, Post",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Rottach-Egern, Rathaus",
+        "to": "Tegernsee",
+        "dep": "16:27",
+        "arr": "16:37",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86996)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "16:52",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T17:07:00+01:00",
+      "arr": "2026-12-06T19:04:00+01:00",
+      "duration_min": 117,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Tegernsee",
+        "dep": "17:08",
+        "arr": "17:28",
+        "headsign": "Tegernsee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87024)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "17:52",
+        "arr": "18:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 93,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 205,
+     "rank_score": 0.6638
+    },
+    {
+     "route": {
+      "id": "enterrottach-mautstelle-obere-firstalm-spitzingsattel-022dbb",
+      "name": "Enterrottach, Mautstelle → Obere Firstalm (1369 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 8.8,
+      "ascent_m": 857,
+      "descent_m": 529,
+      "max_ele_m": 1652,
+      "din_min": 301,
+      "run_min": 121,
+      "max_sac": 3,
+      "t3_km": 1.08,
+      "marked_share": 0.91,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9143,
+      "start": "Enterrottach, Mautstelle",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Obere Firstalm",
+       "kind": "hut",
+       "ele": 1369
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.992,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 16,
+      "cloud_mean": 6,
+      "temp_min": -7,
+      "temp_max": 4,
+      "freezing_level_min_m": 2450,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:55:00+01:00",
+      "arr": "2026-12-06T09:45:00+01:00",
+      "duration_min": 110,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Tegernsee",
+        "to": "Enterrottach, Mautstelle",
+        "dep": "09:21",
+        "arr": "09:44",
+        "headsign": "Sutten, Moni-Alm",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T08:55:00+01:00",
+       "arr": "2026-12-06T10:45:00+01:00",
+       "duration_min": 110,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "10:12",
+         "arr": "10:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "10:35",
+         "arr": "10:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T11:56:00+01:00",
+       "arr": "2026-12-06T13:45:00+01:00",
+       "duration_min": 109,
+       "transfers": 3,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "12:02",
+         "arr": "12:04",
+         "headsign": "Flughafen München",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86973)",
+         "from": "Donnersbergerbrücke",
+         "to": "Tegernsee",
+         "dep": "12:06",
+         "arr": "13:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "13:12",
+         "arr": "13:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "13:35",
+         "arr": "13:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:55",
+     "expected_finish": "15:41",
+     "suggested_return": {
+      "dep": "2026-12-06T16:01:00+01:00",
+      "arr": "2026-12-06T17:38:00+01:00",
+      "duration_min": 97,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "16:02",
+        "arr": "16:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:30",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:01:00+01:00",
+      "arr": "2026-12-06T19:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "München Hbf",
+        "dep": "18:30",
+        "arr": "19:32",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 139,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 207,
+     "rank_score": 0.6595
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-suttenstein-enterrottach-mautstelle-e311df",
+      "name": "Spitzingsattel → Suttenstein (1390 m) → Enterrottach, Mautstelle",
+      "type": "traverse",
+      "distance_km": 9.3,
+      "ascent_m": 591,
+      "descent_m": 920,
+      "max_ele_m": 1652,
+      "din_min": 298,
+      "run_min": 107,
+      "max_sac": 3,
+      "t3_km": 1.23,
+      "marked_share": 0.97,
+      "unpaved_share": 0.96,
+      "road_km": 0.25,
+      "score": 0.9135,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Enterrottach, Mautstelle",
+      "end_mode": "bus",
+      "target": {
+       "name": "Suttenstein",
+       "kind": "viewpoint",
+       "ele": 1390
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.993,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 16,
+      "cloud_mean": 5,
+      "temp_min": -7,
+      "temp_max": 4,
+      "freezing_level_min_m": 2480,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:22:00+01:00",
+      "arr": "2026-12-06T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T07:55:00+01:00",
+       "arr": "2026-12-06T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T08:22:00+01:00",
+       "arr": "2026-12-06T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "14:42",
+     "suggested_return": {
+      "dep": "2026-12-06T15:07:00+01:00",
+      "arr": "2026-12-06T17:04:00+01:00",
+      "duration_min": 117,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Rottach-Egern, Rathaus",
+        "dep": "15:08",
+        "arr": "15:18",
+        "headsign": "Rottach-Egern, Post",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Rottach-Egern, Rathaus",
+        "to": "Tegernsee",
+        "dep": "15:27",
+        "arr": "15:37",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86992)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "15:52",
+        "arr": "16:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T17:07:00+01:00",
+      "arr": "2026-12-06T19:04:00+01:00",
+      "duration_min": 117,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Tegernsee",
+        "dep": "17:08",
+        "arr": "17:28",
+        "headsign": "Tegernsee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87024)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "17:52",
+        "arr": "18:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 144,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 205,
+     "rank_score": 0.6593
+    },
+    {
+     "route": {
+      "id": "kesselberg-pahohe-fahrenbergkopf-walchensee-herzogstandbahn-f78f92",
+      "name": "Kesselberg, Paßhöhe → Fahrenbergkopf (1627 m) → Walchensee, Herzogstandbahn",
+      "type": "traverse",
+      "distance_km": 8.4,
+      "ascent_m": 737,
+      "descent_m": 813,
+      "max_ele_m": 1619,
+      "din_min": 308,
+      "run_min": 111,
+      "max_sac": 3,
+      "t3_km": 0.32,
+      "marked_share": 0.69,
+      "unpaved_share": 0.99,
+      "road_km": 0.05,
+      "score": 0.9025,
+      "start": "Kesselberg, Paßhöhe",
+      "start_mode": "bus",
+      "end": "Walchensee, Herzogstandbahn",
+      "end_mode": "bus",
+      "target": {
+       "name": "Fahrenbergkopf",
+       "kind": "peak",
+       "ele": 1627
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.979,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 10,
+      "cloud_mean": 14,
+      "temp_min": -8,
+      "temp_max": 0,
+      "freezing_level_min_m": 2570,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T06:52:00+01:00",
+      "arr": "2026-12-06T08:33:00+01:00",
+      "duration_min": 101,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB65 (59505)",
+        "from": "München Hbf",
+        "to": "Tutzing",
+        "dep": "06:58",
+        "arr": "07:26",
+        "headsign": "Weilheim",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59615)",
+        "from": "Tutzing",
+        "to": "Kochel",
+        "dep": "07:31",
+        "arr": "08:08",
+        "headsign": "Kochel",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Kochel",
+        "to": "Kesselberg Paßhöhe",
+        "dep": "08:18",
+        "arr": "08:32",
+        "headsign": "Walchensee, Herzogstandbahn",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T06:51:00+01:00",
+       "arr": "2026-12-06T08:33:00+01:00",
+       "duration_min": 102,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59615)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "06:58",
+         "arr": "08:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "08:18",
+         "arr": "08:32",
+         "headsign": "Walchensee, Herzogstandbahn",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T07:52:00+01:00",
+       "arr": "2026-12-06T09:33:00+01:00",
+       "duration_min": 101,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Kesselberg Paßhöhe",
+         "dep": "09:18",
+         "arr": "09:32",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:43",
+     "expected_finish": "14:37",
+     "suggested_return": {
+      "dep": "2026-12-06T15:02:00+01:00",
+      "arr": "2026-12-06T17:06:00+01:00",
+      "duration_min": 124,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "15:03",
+        "arr": "15:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59626)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "15:45",
+        "arr": "17:00",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T19:02:00+01:00",
+      "arr": "2026-12-06T21:08:00+01:00",
+      "duration_min": 126,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Walchensee, Herzogstandbahn",
+        "to": "Kochel",
+        "dep": "19:03",
+        "arr": "19:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59638)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "19:45",
+        "arr": "21:01",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 264,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 225,
+     "rank_score": 0.6402
+    },
+    {
+     "route": {
+      "id": "walchensee-herzogstandbahn-rauchkopf-kesselberg-pahohe-3c0e25",
+      "name": "Walchensee, Herzogstandbahn → Rauchkopf (1428 m) → Kesselberg, Paßhöhe",
+      "type": "traverse",
+      "distance_km": 8.2,
+      "ascent_m": 780,
+      "descent_m": 700,
+      "max_ele_m": 1584,
+      "din_min": 301,
+      "run_min": 112,
+      "max_sac": 3,
+      "t3_km": 0.32,
+      "marked_share": 0.68,
+      "unpaved_share": 0.99,
+      "road_km": 0.05,
+      "score": 0.8949,
+      "start": "Walchensee, Herzogstandbahn",
+      "start_mode": "bus",
+      "end": "Kesselberg, Paßhöhe",
+      "end_mode": "bus",
+      "target": {
+       "name": "Rauchkopf",
+       "kind": "peak",
+       "ele": 1428
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.979,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 10,
+      "cloud_mean": 14,
+      "temp_min": -7,
+      "temp_max": 0,
+      "freezing_level_min_m": 2570,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T06:52:00+01:00",
+      "arr": "2026-12-06T08:40:00+01:00",
+      "duration_min": 108,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB65 (59505)",
+        "from": "München Hbf",
+        "to": "Tutzing",
+        "dep": "06:58",
+        "arr": "07:26",
+        "headsign": "Weilheim",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59615)",
+        "from": "Tutzing",
+        "to": "Kochel",
+        "dep": "07:31",
+        "arr": "08:08",
+        "headsign": "Kochel",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Kochel",
+        "to": "Walchensee, Herzogstandbahn",
+        "dep": "08:18",
+        "arr": "08:39",
+        "headsign": "Walchensee, Herzogstandbahn",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T06:51:00+01:00",
+       "arr": "2026-12-06T08:40:00+01:00",
+       "duration_min": 109,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59615)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "06:58",
+         "arr": "08:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Walchensee, Herzogstandbahn",
+         "dep": "08:18",
+         "arr": "08:39",
+         "headsign": "Walchensee, Herzogstandbahn",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T07:52:00+01:00",
+       "arr": "2026-12-06T09:40:00+01:00",
+       "duration_min": 108,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Walchensee, Herzogstandbahn",
+         "dep": "09:18",
+         "arr": "09:39",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:50",
+     "expected_finish": "14:36",
+     "suggested_return": {
+      "dep": "2026-12-06T14:59:00+01:00",
+      "arr": "2026-12-06T17:06:00+01:00",
+      "duration_min": 127,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Helmerhütte",
+        "to": "Kochel",
+        "dep": "15:11",
+        "arr": "15:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59626)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "15:45",
+        "arr": "17:00",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:59:00+01:00",
+      "arr": "2026-12-06T21:08:00+01:00",
+      "duration_min": 129,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Helmerhütte",
+        "to": "Kochel",
+        "dep": "19:11",
+        "arr": "19:24",
+        "headsign": "Kochel",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB66 (59638)",
+        "from": "Kochel",
+        "to": "München Hbf",
+        "dep": "19:45",
+        "arr": "21:01",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 262,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 235,
+     "rank_score": 0.6327
+    },
+    {
+     "route": {
+      "id": "kreuth-siebenhutten-graseckwand-kreuth-klamm-3617e5",
+      "name": "Kreuth, Siebenhütten → Graseckwand (1400 m) → Kreuth, Klamm",
+      "type": "traverse",
+      "distance_km": 9.9,
+      "ascent_m": 641,
+      "descent_m": 620,
+      "max_ele_m": 1378,
+      "din_min": 277,
+      "run_min": 114,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.91,
+      "unpaved_share": 0.99,
+      "road_km": 0.16,
+      "score": 0.8806,
+      "start": "Kreuth, Siebenhütten",
+      "start_mode": "bus",
+      "end": "Kreuth, Klamm",
+      "end_mode": "bus",
+      "target": {
+       "name": "Graseckwand",
+       "kind": "peak",
+       "ele": 1400
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.995,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 11,
+      "cloud_mean": 3,
+      "temp_min": -4,
+      "temp_max": 3,
+      "freezing_level_min_m": 2520,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T06:56:00+01:00",
+      "arr": "2026-12-06T09:06:00+01:00",
+      "duration_min": 130,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S1",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:02",
+        "arr": "07:04",
+        "headsign": "Freising",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86953)",
+        "from": "Donnersbergerbrücke",
+        "to": "Tegernsee",
+        "dep": "07:06",
+        "arr": "08:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Tegernsee",
+        "to": "Wildbad Kreuth",
+        "dep": "08:17",
+        "arr": "08:52",
+        "headsign": "Wildbad Kreuth",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T06:55:00+01:00",
+       "arr": "2026-12-06T09:06:00+01:00",
+       "duration_min": 131,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86953)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "07:02",
+         "arr": "08:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Wildbad Kreuth",
+         "dep": "08:17",
+         "arr": "08:52",
+         "headsign": "Wildbad Kreuth",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T07:55:00+01:00",
+       "arr": "2026-12-06T09:55:00+01:00",
+       "duration_min": 120,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86957)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "08:02",
+         "arr": "09:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Siebenhütten",
+         "dep": "09:17",
+         "arr": "09:54",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:16",
+     "expected_finish": "14:34",
+     "suggested_return": {
+      "dep": "2026-12-06T15:56:00+01:00",
+      "arr": "2026-12-06T18:04:00+01:00",
+      "duration_min": 128,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Klamm",
+        "to": "Tegernsee",
+        "dep": "15:57",
+        "arr": "16:37",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86996)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "16:52",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:13:00+01:00",
+      "arr": "2026-12-06T20:02:00+01:00",
+      "duration_min": 109,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Klamm",
+        "to": "Tegernsee",
+        "dep": "18:14",
+        "arr": "18:41",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87028)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "18:52",
+        "arr": "19:55",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 218,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 258,
+     "rank_score": 0.6277
+    },
+    {
+     "route": {
+      "id": "hammersbach-sauwankl-kreuzeck-alpspitzbahn-9df090",
+      "name": "Hammersbach → Sauwankl (1537 m) → Kreuzeck-/Alpspitzbahn",
+      "type": "traverse",
+      "distance_km": 9.3,
+      "ascent_m": 790,
+      "descent_m": 805,
+      "max_ele_m": 1539,
+      "din_min": 324,
+      "run_min": 121,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.56,
+      "unpaved_share": 0.95,
+      "road_km": 0.26,
+      "score": 0.8562,
+      "start": "Hammersbach",
+      "start_mode": "rail",
+      "end": "Kreuzeck-/Alpspitzbahn",
+      "end_mode": "rail",
+      "target": {
+       "name": "Sauwankl",
+       "kind": "peak",
+       "ele": 1537
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.996,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 8,
+      "cloud_mean": 3,
+      "temp_min": -7,
+      "temp_max": 6,
+      "freezing_level_min_m": 2590,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:26:00+01:00",
+      "arr": "2026-12-06T09:28:00+01:00",
+      "duration_min": 122,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1002) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "07:32",
+        "arr": "08:56",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1002)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "Hammersbach",
+        "dep": "09:15",
+        "arr": "09:27",
+        "headsign": "Zugspitzplatt",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T08:26:00+01:00",
+       "arr": "2026-12-06T10:28:00+01:00",
+       "duration_min": 122,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1004) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5413)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "08:32",
+         "arr": "09:55",
+         "headsign": "Innsbruck Hbf",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1004)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Hammersbach",
+         "dep": "10:15",
+         "arr": "10:27",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T09:26:00+01:00",
+       "arr": "2026-12-06T11:28:00+01:00",
+       "duration_min": 122,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1006) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "09:32",
+         "arr": "10:55",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1006)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Hammersbach",
+         "dep": "11:15",
+         "arr": "11:27",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:38",
+     "expected_finish": "15:50",
+     "suggested_return": {
+      "dep": "2026-12-06T16:36:00+01:00",
+      "arr": "2026-12-06T18:33:00+01:00",
+      "duration_min": 117,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1021) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1021)",
+        "from": "Kreuzeck-/Alpspitzbahn",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "16:37",
+        "arr": "16:50",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5422)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "17:05",
+        "arr": "18:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:32:00+01:00",
+      "arr": "2026-12-06T20:33:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "322",
+        "from": "Kreuzeck-/Alpspitzbahn",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "18:35",
+        "arr": "18:59",
+        "headsign": "Partenkirchen, Klinikum",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5428)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "19:05",
+        "arr": "20:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 161,
+     "covered_by_dticket": false,
+     "transit_issues": [
+      "RB64 (1002) not covered by the Deutschlandticket",
+      "RB64 (1021) not covered by the Deutschlandticket"
+     ],
+     "travel_min_total": 239,
+     "rank_score": 0.454
+    }
+   ],
+   "runs": [
+    {
+     "route": {
+      "id": "spitzingsattel-rokopf-albert-link-hutte-bc1248",
+      "name": "Spitzingsattel → Roßkopf (1579 m) → Albert-Link-Hütte",
+      "type": "traverse",
+      "distance_km": 10.5,
+      "ascent_m": 711,
+      "descent_m": 800,
+      "max_ele_m": 1571,
+      "din_min": 317,
+      "run_min": 123,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.8,
+      "unpaved_share": 0.96,
+      "road_km": 0.12,
+      "score": 0.8997,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Albert-Link-Hütte",
+      "end_mode": "bus",
+      "target": {
+       "name": "Roßkopf",
+       "kind": "peak",
+       "ele": 1579
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 12,
+      "cloud_mean": 0,
+      "temp_min": -4,
+      "temp_max": 2,
+      "freezing_level_min_m": 2520,
+      "snow_depth_top_m": 0.01
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:22:00+01:00",
+      "arr": "2026-12-06T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T07:55:00+01:00",
+       "arr": "2026-12-06T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T08:22:00+01:00",
+       "arr": "2026-12-06T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "11:15",
+     "suggested_return": {
+      "dep": "2026-12-06T11:48:00+01:00",
+      "arr": "2026-12-06T13:38:00+01:00",
+      "duration_min": 110,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "12:00",
+        "arr": "12:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:30",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T17:48:00+01:00",
+      "arr": "2026-12-06T19:39:00+01:00",
+      "duration_min": 111,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "18:00",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "München Hbf",
+        "dep": "18:30",
+        "arr": "19:32",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 392,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 198,
+     "rank_score": 0.6497
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-stumpfling-fischhausen-neuhaus-45d295",
+      "name": "Spitzingsattel → Stümpfling (1506 m) → Fischhausen-Neuhaus",
+      "type": "traverse",
+      "distance_km": 11.6,
+      "ascent_m": 507,
+      "descent_m": 838,
+      "max_ele_m": 1504,
+      "din_min": 289,
+      "run_min": 117,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.95,
+      "unpaved_share": 0.94,
+      "road_km": 0.54,
+      "score": 0.8982,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Fischhausen-Neuhaus",
+      "end_mode": "rail",
+      "target": {
+       "name": "Stümpfling",
+       "kind": "peak",
+       "ele": 1506
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 16,
+      "cloud_mean": 0,
+      "temp_min": -6,
+      "temp_max": 4,
+      "freezing_level_min_m": 2540,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:22:00+01:00",
+      "arr": "2026-12-06T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "München Hbf",
+        "to": "Schliersee",
+        "dep": "07:29",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Kirche",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T07:55:00+01:00",
+       "arr": "2026-12-06T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T08:22:00+01:00",
+       "arr": "2026-12-06T09:46:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:29",
+         "arr": "09:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:31",
+         "arr": "09:45",
+         "headsign": "Spitzingsee, Kirche",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "11:08",
+     "suggested_return": {
+      "dep": "2026-12-06T12:18:00+01:00",
+      "arr": "2026-12-06T13:38:00+01:00",
+      "duration_min": 80,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Fischhausen-Neuhaus",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:20",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:32",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T20:47:00+01:00",
+      "arr": "2026-12-06T22:04:00+01:00",
+      "duration_min": 77,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Fischhausen-Neuhaus",
+        "to": "München Hbf",
+        "dep": "20:49",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 578,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 168,
+     "rank_score": 0.6482
+    },
+    {
+     "route": {
+      "id": "kreuth-klamm-graseckwand-kreuth-raineralm-99d5f7",
+      "name": "Kreuth, Klamm → Graseckwand (1400 m) → Kreuth, Raineralm",
+      "type": "traverse",
+      "distance_km": 11.9,
+      "ascent_m": 621,
+      "descent_m": 667,
+      "max_ele_m": 1378,
+      "din_min": 293,
+      "run_min": 126,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.84,
+      "unpaved_share": 0.99,
+      "road_km": 0.25,
+      "score": 0.8742,
+      "start": "Kreuth, Klamm",
+      "start_mode": "bus",
+      "end": "Kreuth, Raineralm",
+      "end_mode": "bus",
+      "target": {
+       "name": "Graseckwand",
+       "kind": "peak",
+       "ele": 1400
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 1.0,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 0,
+      "gust_max_kmh": 10,
+      "cloud_mean": 0,
+      "temp_min": -2,
+      "temp_max": 3,
+      "freezing_level_min_m": 2550,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-06T07:55:00+01:00",
+      "arr": "2026-12-06T09:56:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Tegernsee",
+        "to": "Kreuth, Klamm",
+        "dep": "09:17",
+        "arr": "09:55",
+        "headsign": "Kreuth, Klamm",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-06T08:55:00+01:00",
+       "arr": "2026-12-06T10:56:00+01:00",
+       "duration_min": 121,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Klamm",
+         "dep": "10:17",
+         "arr": "10:55",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-06T13:56:00+01:00",
+       "arr": "2026-12-06T15:56:00+01:00",
+       "duration_min": 120,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S1",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "14:02",
+         "arr": "14:04",
+         "headsign": "Freising",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86977)",
+         "from": "Donnersbergerbrücke",
+         "to": "Tegernsee",
+         "dep": "14:06",
+         "arr": "15:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "356",
+         "from": "Tegernsee",
+         "to": "Kreuth, Klamm",
+         "dep": "15:17",
+         "arr": "15:55",
+         "headsign": "Kreuth, Klamm",
+         "agency": "Regionalverkehr Oberbayer (überregional)",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:06",
+     "expected_finish": "12:24",
+     "suggested_return": {
+      "dep": "2026-12-06T14:00:00+01:00",
+      "arr": "2026-12-06T16:02:00+01:00",
+      "duration_min": 122,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Raineralm",
+        "to": "Tegernsee",
+        "dep": "14:01",
+        "arr": "14:37",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86988)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "14:52",
+        "arr": "15:55",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-06T18:47:00+01:00",
+      "arr": "2026-12-06T20:39:00+01:00",
+      "duration_min": 112,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Kreuth, Raineralm",
+        "to": "Tegernsee",
+        "dep": "18:48",
+        "arr": "19:10",
+        "headsign": "Tegernsee",
+        "agency": "Regionalverkehr Oberbayer (überregional)",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87030)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "19:22",
+        "arr": "20:32",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 382,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 243,
+     "rank_score": 0.6242
+    }
+   ],
+   "fallbacks": []
+  }
+ },
+ "notes": []
+}

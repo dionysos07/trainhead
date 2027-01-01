@@ -1,0 +1,4 @@
+2026-12-31 20:40:24,653 INFO trainhead.plan: pool sizes: {'hike': 2120, 'run': 1558, 'fallback': 64}
+2026-12-31 20:40:24,665 INFO trainhead.plan: 345 weather points
+2026-12-31 20:45:48,509 INFO trainhead.plan: 94 connection lookups, 0 failed
+2026-12-31 20:45:48,522 INFO trainhead: weekly: 23 candidates

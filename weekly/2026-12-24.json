@@ -1,0 +1,4603 @@
+{
+ "generated_at": "2026-12-24T20:40+01:00",
+ "home": {
+  "name": "München Hbf",
+  "id": "at-Railway-Current-Reference-Data-2026_de:09162:100:11:11",
+  "lat": 48.13988,
+  "lon": 11.557491
+ },
+ "days": {
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "weekday": "saturday",
+   "hikes": [
+    {
+     "route": {
+      "id": "enterrottach-mautstelle-bodenschneid-spitzingsattel-a1e219",
+      "name": "Enterrottach, Mautstelle → Bodenschneid (1669 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 8.8,
+      "ascent_m": 857,
+      "descent_m": 529,
+      "max_ele_m": 1652,
+      "din_min": 301,
+      "run_min": 121,
+      "max_sac": 3,
+      "t3_km": 1.08,
+      "marked_share": 0.91,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9293,
+      "start": "Enterrottach, Mautstelle",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Bodenschneid",
+       "kind": "peak",
+       "ele": 1669
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.835,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.2,
+      "precip_prob_max": 20,
+      "gust_max_kmh": 24,
+      "cloud_mean": 77,
+      "temp_min": 1,
+      "temp_max": 9,
+      "freezing_level_min_m": 2260,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:55:00+01:00",
+      "arr": "2026-12-26T09:45:00+01:00",
+      "duration_min": 110,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Tegernsee",
+        "to": "Enterrottach, Mautstelle",
+        "dep": "09:21",
+        "arr": "09:44",
+        "headsign": "Sutten, Moni-Alm",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:54:00+01:00",
+       "arr": "2026-12-26T10:45:00+01:00",
+       "duration_min": 111,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "10:12",
+         "arr": "10:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "10:35",
+         "arr": "10:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T11:54:00+01:00",
+       "arr": "2026-12-26T13:45:00+01:00",
+       "duration_min": 111,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86973)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "12:02",
+         "arr": "13:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "13:12",
+         "arr": "13:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "13:35",
+         "arr": "13:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:55",
+     "expected_finish": "15:41",
+     "suggested_return": {
+      "dep": "2026-12-26T16:01:00+01:00",
+      "arr": "2026-12-26T17:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "16:02",
+        "arr": "16:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:30",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T18:01:00+01:00",
+      "arr": "2026-12-26T19:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 139,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 208,
+     "rank_score": 0.5796
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-stumpfling-enterrottach-mautstelle-5e765c",
+      "name": "Spitzingsattel → Stümpfling (1506 m) → Enterrottach, Mautstelle",
+      "type": "traverse",
+      "distance_km": 10.7,
+      "ascent_m": 695,
+      "descent_m": 1024,
+      "max_ele_m": 1652,
+      "din_min": 342,
+      "run_min": 124,
+      "max_sac": 3,
+      "t3_km": 1.23,
+      "marked_share": 0.98,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9186,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Enterrottach, Mautstelle",
+      "end_mode": "bus",
+      "target": {
+       "name": "Stümpfling",
+       "kind": "peak",
+       "ele": 1506
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.835,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.2,
+      "precip_prob_max": 35,
+      "gust_max_kmh": 24,
+      "cloud_mean": 77,
+      "temp_min": 1,
+      "temp_max": 9,
+      "freezing_level_min_m": 2260,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Schliersee",
+        "dep": "07:33",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Stümpflingbahn",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T08:50:00+01:00",
+       "duration_min": 89,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "07:29",
+         "arr": "08:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "08:31",
+         "arr": "08:49",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T07:55:00+01:00",
+       "arr": "2026-12-26T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "15:33",
+     "suggested_return": {
+      "dep": "2026-12-26T16:07:00+01:00",
+      "arr": "2026-12-26T18:05:00+01:00",
+      "duration_min": 118,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Rottach-Egern, Rathaus",
+        "dep": "16:08",
+        "arr": "16:18",
+        "headsign": "Rottach-Egern, Post",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Rottach-Egern, Rathaus",
+        "to": "Tegernsee",
+        "dep": "16:27",
+        "arr": "16:37",
+        "headsign": "Tegernsee",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86996)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "16:52",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T17:07:00+01:00",
+      "arr": "2026-12-26T19:05:00+01:00",
+      "duration_min": 118,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Tegernsee",
+        "dep": "17:08",
+        "arr": "17:28",
+        "headsign": "Tegernsee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87024)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "17:52",
+        "arr": "18:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 93,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 206,
+     "rank_score": 0.5701
+    },
+    {
+     "route": {
+      "id": "enterrottach-mautstelle-obere-firstalm-spitzingsattel-022dbb",
+      "name": "Enterrottach, Mautstelle → Obere Firstalm (1369 m) → Spitzingsattel",
+      "type": "traverse",
+      "distance_km": 8.8,
+      "ascent_m": 857,
+      "descent_m": 529,
+      "max_ele_m": 1652,
+      "din_min": 301,
+      "run_min": 121,
+      "max_sac": 3,
+      "t3_km": 1.08,
+      "marked_share": 0.91,
+      "unpaved_share": 0.97,
+      "road_km": 0.25,
+      "score": 0.9143,
+      "start": "Enterrottach, Mautstelle",
+      "start_mode": "bus",
+      "end": "Spitzingsattel",
+      "end_mode": "bus",
+      "target": {
+       "name": "Obere Firstalm",
+       "kind": "hut",
+       "ele": 1369
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.835,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.2,
+      "precip_prob_max": 20,
+      "gust_max_kmh": 24,
+      "cloud_mean": 77,
+      "temp_min": 1,
+      "temp_max": 9,
+      "freezing_level_min_m": 2260,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:55:00+01:00",
+      "arr": "2026-12-26T09:45:00+01:00",
+      "duration_min": 110,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86957)",
+        "from": "München Hbf",
+        "to": "Tegernsee",
+        "dep": "08:02",
+        "arr": "09:09",
+        "headsign": "Tegernsee",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Tegernsee",
+        "to": "Enterrottach, Mautstelle",
+        "dep": "09:21",
+        "arr": "09:44",
+        "headsign": "Sutten, Moni-Alm",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:54:00+01:00",
+       "arr": "2026-12-26T10:45:00+01:00",
+       "duration_min": 111,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86961)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "09:02",
+         "arr": "10:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "10:12",
+         "arr": "10:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "10:35",
+         "arr": "10:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T11:54:00+01:00",
+       "arr": "2026-12-26T13:45:00+01:00",
+       "duration_min": 111,
+       "transfers": 2,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB57 (86973)",
+         "from": "München Hbf",
+         "to": "Tegernsee",
+         "dep": "12:02",
+         "arr": "13:09",
+         "headsign": "Tegernsee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "359",
+         "from": "Tegernsee",
+         "to": "Rottach-Egern, Rathaus",
+         "dep": "13:12",
+         "arr": "13:22",
+         "headsign": "Tegernsee ü. Bad Wiessee (Ring A)",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "360",
+         "from": "Rottach-Egern, Rathaus",
+         "to": "Enterrottach, Mautstelle",
+         "dep": "13:35",
+         "arr": "13:44",
+         "headsign": "Sutten, Moni-Alm",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:55",
+     "expected_finish": "15:41",
+     "suggested_return": {
+      "dep": "2026-12-26T16:01:00+01:00",
+      "arr": "2026-12-26T17:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "16:02",
+        "arr": "16:19",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:30",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T18:01:00+01:00",
+      "arr": "2026-12-26T19:39:00+01:00",
+      "duration_min": 98,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsattel",
+        "to": "Schliersee",
+        "dep": "18:02",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 139,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 208,
+     "rank_score": 0.5662
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-bodenschneidhaus-enterrottach-mautstelle-71a820",
+      "name": "Spitzingsattel → Bodenschneidhaus (1365 m) → Enterrottach, Mautstelle",
+      "type": "traverse",
+      "distance_km": 10.4,
+      "ascent_m": 647,
+      "descent_m": 975,
+      "max_ele_m": 1652,
+      "din_min": 324,
+      "run_min": 118,
+      "max_sac": 3,
+      "t3_km": 0.94,
+      "marked_share": 0.92,
+      "unpaved_share": 0.98,
+      "road_km": 0.25,
+      "score": 0.9113,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Enterrottach, Mautstelle",
+      "end_mode": "bus",
+      "target": {
+       "name": "Bodenschneidhaus",
+       "kind": "hut",
+       "ele": 1365
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.835,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.2,
+      "precip_prob_max": 35,
+      "gust_max_kmh": 24,
+      "cloud_mean": 77,
+      "temp_min": 1,
+      "temp_max": 9,
+      "freezing_level_min_m": 2260,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Schliersee",
+        "dep": "07:33",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Stümpflingbahn",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T08:50:00+01:00",
+       "duration_min": 89,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "07:29",
+         "arr": "08:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "08:31",
+         "arr": "08:49",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T07:55:00+01:00",
+       "arr": "2026-12-26T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "15:12",
+     "suggested_return": {
+      "dep": "2026-12-26T16:07:00+01:00",
+      "arr": "2026-12-26T18:05:00+01:00",
+      "duration_min": 118,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Rottach-Egern, Rathaus",
+        "dep": "16:08",
+        "arr": "16:18",
+        "headsign": "Rottach-Egern, Post",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "356",
+        "from": "Rottach-Egern, Rathaus",
+        "to": "Tegernsee",
+        "dep": "16:27",
+        "arr": "16:37",
+        "headsign": "Tegernsee",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (86996)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "16:52",
+        "arr": "17:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T17:07:00+01:00",
+      "arr": "2026-12-26T19:05:00+01:00",
+      "duration_min": 118,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "360",
+        "from": "Enterrottach, Mautstelle",
+        "to": "Tegernsee",
+        "dep": "17:08",
+        "arr": "17:28",
+        "headsign": "Tegernsee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB57 (87024)",
+        "from": "Tegernsee",
+        "to": "München Hbf",
+        "dep": "17:52",
+        "arr": "18:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 114,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 206,
+     "rank_score": 0.5636
+    },
+    {
+     "route": {
+      "id": "osterhofen-oberbayern-seebergkopf-bayrischzell-ecd1bf",
+      "name": "Osterhofen (Oberbayern) → Seebergkopf (1538 m) → Bayrischzell",
+      "type": "traverse",
+      "distance_km": 13.0,
+      "ascent_m": 770,
+      "descent_m": 774,
+      "max_ele_m": 1532,
+      "din_min": 345,
+      "run_min": 145,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.91,
+      "unpaved_share": 0.89,
+      "road_km": 0.82,
+      "score": 0.8589,
+      "start": "Osterhofen (Oberbayern)",
+      "start_mode": "rail",
+      "end": "Bayrischzell",
+      "end_mode": "rail",
+      "target": {
+       "name": "Seebergkopf",
+       "kind": "peak",
+       "ele": 1538
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.859,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.1,
+      "precip_prob_max": 38,
+      "gust_max_kmh": 13,
+      "cloud_mean": 77,
+      "temp_min": 2,
+      "temp_max": 9,
+      "freezing_level_min_m": 2250,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T08:53:00+01:00",
+      "duration_min": 91,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Osterhofen (Oberbay)",
+        "dep": "07:33",
+        "arr": "08:52",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T08:53:00+01:00",
+       "duration_min": 92,
+       "transfers": 0,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "07:29",
+         "arr": "08:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T08:22:00+01:00",
+       "arr": "2026-12-26T09:53:00+01:00",
+       "duration_min": 91,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S2",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "08:28",
+         "arr": "08:31",
+         "headsign": "Petershausen",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "Donnersbergerbrücke",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "08:33",
+         "arr": "09:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:03",
+     "expected_finish": "15:39",
+     "suggested_return": {
+      "dep": "2026-12-26T16:02:00+01:00",
+      "arr": "2026-12-26T17:39:00+01:00",
+      "duration_min": 97,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77394)",
+        "from": "Bayrischzell",
+        "to": "Donnersbergerbrücke",
+        "dep": "16:03",
+        "arr": "17:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "17:30",
+        "arr": "17:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T20:31:00+01:00",
+      "arr": "2026-12-26T22:05:00+01:00",
+      "duration_min": 94,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Bayrischzell",
+        "to": "München Hbf",
+        "dep": "20:32",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 291,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 188,
+     "rank_score": 0.5302
+    },
+    {
+     "route": {
+      "id": "hammersbach-sauwankl-kreuzeck-alpspitzbahn-9df090",
+      "name": "Hammersbach → Sauwankl (1537 m) → Kreuzeck-/Alpspitzbahn",
+      "type": "traverse",
+      "distance_km": 9.3,
+      "ascent_m": 790,
+      "descent_m": 805,
+      "max_ele_m": 1539,
+      "din_min": 324,
+      "run_min": 121,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.56,
+      "unpaved_share": 0.95,
+      "road_km": 0.26,
+      "score": 0.8562,
+      "start": "Hammersbach",
+      "start_mode": "rail",
+      "end": "Kreuzeck-/Alpspitzbahn",
+      "end_mode": "rail",
+      "target": {
+       "name": "Sauwankl",
+       "kind": "peak",
+       "ele": 1537
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.878,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 5,
+      "gust_max_kmh": 10,
+      "cloud_mean": 81,
+      "temp_min": 3,
+      "temp_max": 10,
+      "freezing_level_min_m": 3580,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:25:00+01:00",
+      "arr": "2026-12-26T09:28:00+01:00",
+      "duration_min": 123,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1002) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "07:32",
+        "arr": "08:56",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1002)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "Hammersbach",
+        "dep": "09:15",
+        "arr": "09:27",
+        "headsign": "Zugspitzplatt",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:25:00+01:00",
+       "arr": "2026-12-26T10:28:00+01:00",
+       "duration_min": 123,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1004) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5413)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "08:32",
+         "arr": "09:55",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1004)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Hammersbach",
+         "dep": "10:15",
+         "arr": "10:27",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T09:25:00+01:00",
+       "arr": "2026-12-26T11:28:00+01:00",
+       "duration_min": 123,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1006) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "09:32",
+         "arr": "10:55",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1006)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Hammersbach",
+         "dep": "11:15",
+         "arr": "11:27",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:38",
+     "expected_finish": "15:50",
+     "suggested_return": {
+      "dep": "2026-12-26T16:36:00+01:00",
+      "arr": "2026-12-26T18:33:00+01:00",
+      "duration_min": 117,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1021) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1021)",
+        "from": "Kreuzeck-/Alpspitzbahn",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "16:37",
+        "arr": "16:50",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5422)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "17:05",
+        "arr": "18:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T18:32:00+01:00",
+      "arr": "2026-12-26T20:33:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "322",
+        "from": "Kreuzeck-/Alpspitzbahn",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "18:35",
+        "arr": "18:59",
+        "headsign": "Partenkirchen, Klinikum",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5428)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "19:05",
+        "arr": "20:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 161,
+     "covered_by_dticket": false,
+     "transit_issues": [
+      "RB64 (1002) not covered by the Deutschlandticket",
+      "RB64 (1021) not covered by the Deutschlandticket"
+     ],
+     "travel_min_total": 240,
+     "rank_score": 0.3883
+    },
+    {
+     "route": {
+      "id": "schlo-elmau-grunkopf-mittenwald-8c5e91",
+      "name": "Schloß Elmau → Grünkopf (1587 m) → Mittenwald",
+      "type": "traverse",
+      "distance_km": 13.1,
+      "ascent_m": 647,
+      "descent_m": 725,
+      "max_ele_m": 1585,
+      "din_min": 315,
+      "run_min": 137,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.78,
+      "unpaved_share": 0.86,
+      "road_km": 1.28,
+      "score": 0.8627,
+      "start": "Schloß Elmau",
+      "start_mode": "bus",
+      "end": "Mittenwald",
+      "end_mode": "rail",
+      "target": {
+       "name": "Grünkopf",
+       "kind": "peak",
+       "ele": 1587
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.521,
+      "flags": [
+       "finishes after sunset (16:29)"
+      ],
+      "storm": false,
+      "precip_mm": 0.1,
+      "precip_prob_max": 5,
+      "gust_max_kmh": 16,
+      "cloud_mean": 36,
+      "temp_min": 1,
+      "temp_max": 9,
+      "freezing_level_min_m": 3550,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:25:00+01:00",
+      "arr": "2026-12-26T09:50:00+01:00",
+      "duration_min": 145,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Klais",
+        "dep": "07:32",
+        "arr": "09:18",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "994",
+        "from": "Klais",
+        "to": "Schloss Elmau",
+        "dep": "09:40",
+        "arr": "09:49",
+        "headsign": "Wallgau, Flößer-/Schöttlstraße",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:25:00+01:00",
+       "arr": "2026-12-26T10:39:00+01:00",
+       "duration_min": 134,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5413)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "08:32",
+         "arr": "10:15",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Schloss Elmau",
+         "dep": "10:29",
+         "arr": "10:38",
+         "headsign": "Mittenwald",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T13:25:00+01:00",
+       "arr": "2026-12-26T15:49:00+01:00",
+       "duration_min": 144,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5423)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "13:32",
+         "arr": "15:15",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Schloss Elmau",
+         "dep": "15:39",
+         "arr": "15:48",
+         "headsign": "Mittenwald",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:00",
+     "expected_finish": "16:02",
+     "suggested_return": {
+      "dep": "2026-12-26T16:32:00+01:00",
+      "arr": "2026-12-26T18:33:00+01:00",
+      "duration_min": 121,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5422)",
+        "from": "Mittenwald",
+        "to": "München Hbf",
+        "dep": "16:34",
+        "arr": "18:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T19:34:00+01:00",
+      "arr": "2026-12-26T21:33:00+01:00",
+      "duration_min": 119,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S6",
+        "from": "Mittenwald",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:36",
+        "arr": "19:57",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 211,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 266,
+     "rank_score": 0.3441
+    },
+    {
+     "route": {
+      "id": "kreuzeck-alpspitzbahn-kreuzalm-hammersbach-713fd3",
+      "name": "Kreuzeck-/Alpspitzbahn → Kreuzalm (1600 m) → Hammersbach",
+      "type": "traverse",
+      "distance_km": 9.5,
+      "ascent_m": 901,
+      "descent_m": 883,
+      "max_ele_m": 1635,
+      "din_min": 358,
+      "run_min": 130,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.73,
+      "unpaved_share": 0.94,
+      "road_km": 0.26,
+      "score": 0.8443,
+      "start": "Kreuzeck-/Alpspitzbahn",
+      "start_mode": "rail",
+      "end": "Hammersbach",
+      "end_mode": "rail",
+      "target": {
+       "name": "Kreuzalm",
+       "kind": "inn",
+       "ele": 1600
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.475,
+      "flags": [
+       "finishes after sunset (16:29)"
+      ],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 8,
+      "gust_max_kmh": 10,
+      "cloud_mean": 84,
+      "temp_min": 2,
+      "temp_max": 10,
+      "freezing_level_min_m": 3580,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:25:00+01:00",
+      "arr": "2026-12-26T09:25:00+01:00",
+      "duration_min": 120,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1002) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "07:32",
+        "arr": "08:56",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1002)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "Kreuzeck-/Alpspitzbahn",
+        "dep": "09:15",
+        "arr": "09:24",
+        "headsign": "Zugspitzplatt",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:25:00+01:00",
+       "arr": "2026-12-26T10:25:00+01:00",
+       "duration_min": 120,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1004) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5413)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "08:32",
+         "arr": "09:55",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1004)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Kreuzeck-/Alpspitzbahn",
+         "dep": "10:15",
+         "arr": "10:24",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T09:25:00+01:00",
+       "arr": "2026-12-26T11:25:00+01:00",
+       "duration_min": 120,
+       "transfers": 1,
+       "covered_by_dticket": false,
+       "issues": [
+        "RB64 (1006) not covered by the Deutschlandticket"
+       ],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "09:32",
+         "arr": "10:55",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB64 (1006)",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Kreuzeck-/Alpspitzbahn",
+         "dep": "11:15",
+         "arr": "11:24",
+         "headsign": "Zugspitzplatt",
+         "agency": "Bayerische Zugspitzbahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:35",
+     "expected_finish": "16:26",
+     "suggested_return": {
+      "dep": "2026-12-26T17:32:00+01:00",
+      "arr": "2026-12-26T19:33:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1023) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1023)",
+        "from": "Hammersbach",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "17:33",
+        "arr": "17:50",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5426)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "18:07",
+        "arr": "19:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T19:30:00+01:00",
+      "arr": "2026-12-26T21:33:00+01:00",
+      "duration_min": 123,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "315",
+        "from": "Hammersbach",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:34",
+        "arr": "19:56",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 183,
+     "covered_by_dticket": false,
+     "transit_issues": [
+      "RB64 (1002) not covered by the Deutschlandticket",
+      "RB64 (1023) not covered by the Deutschlandticket"
+     ],
+     "travel_min_total": 241,
+     "rank_score": 0.1562
+    }
+   ],
+   "runs": [
+    {
+     "route": {
+      "id": "albert-link-hutte-obere-maxlraineralm-osterhofen-oberbayern-771196",
+      "name": "Albert-Link-Hütte → Obere Maxlraineralm (1528 m) → Osterhofen (Oberbayern)",
+      "type": "traverse",
+      "distance_km": 12.7,
+      "ascent_m": 580,
+      "descent_m": 826,
+      "max_ele_m": 1594,
+      "din_min": 310,
+      "run_min": 129,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.95,
+      "unpaved_share": 0.72,
+      "road_km": 0.74,
+      "score": 0.8769,
+      "start": "Albert-Link-Hütte",
+      "start_mode": "bus",
+      "end": "Osterhofen (Oberbayern)",
+      "end_mode": "rail",
+      "target": {
+       "name": "Obere Maxlraineralm",
+       "kind": "hut",
+       "ele": 1528
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.85,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 35,
+      "gust_max_kmh": 4,
+      "cloud_mean": 100,
+      "temp_min": 1,
+      "temp_max": 6,
+      "freezing_level_min_m": 2230,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T09:06:00+01:00",
+      "duration_min": 104,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Schliersee",
+        "dep": "07:33",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsee, Kirche",
+        "dep": "08:31",
+        "arr": "08:54",
+        "headsign": "Spitzingsee, Stümpflingbahn",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T09:06:00+01:00",
+       "duration_min": 105,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "07:29",
+         "arr": "08:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "08:31",
+         "arr": "08:54",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T07:55:00+01:00",
+       "arr": "2026-12-26T09:32:00+01:00",
+       "duration_min": 97,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsee, Kirche",
+         "dep": "09:01",
+         "arr": "09:20",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:16",
+     "expected_finish": "11:37",
+     "suggested_return": {
+      "dep": "2026-12-26T12:05:00+01:00",
+      "arr": "2026-12-26T13:39:00+01:00",
+      "duration_min": 94,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Osterhofen (Oberbay)",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:06",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T20:34:00+01:00",
+      "arr": "2026-12-26T22:05:00+01:00",
+      "duration_min": 91,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Osterhofen (Oberbay)",
+        "to": "München Hbf",
+        "dep": "20:35",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 536,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 198,
+     "rank_score": 0.5414
+    },
+    {
+     "route": {
+      "id": "spitzingsattel-rokopf-albert-link-hutte-bc1248",
+      "name": "Spitzingsattel → Roßkopf (1579 m) → Albert-Link-Hütte",
+      "type": "traverse",
+      "distance_km": 10.5,
+      "ascent_m": 711,
+      "descent_m": 800,
+      "max_ele_m": 1571,
+      "din_min": 317,
+      "run_min": 123,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.8,
+      "unpaved_share": 0.96,
+      "road_km": 0.12,
+      "score": 0.8997,
+      "start": "Spitzingsattel",
+      "start_mode": "bus",
+      "end": "Albert-Link-Hütte",
+      "end_mode": "bus",
+      "target": {
+       "name": "Roßkopf",
+       "kind": "peak",
+       "ele": 1579
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.8,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.2,
+      "precip_prob_max": 35,
+      "gust_max_kmh": 4,
+      "cloud_mean": 100,
+      "temp_min": 1,
+      "temp_max": 6,
+      "freezing_level_min_m": 2250,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T08:50:00+01:00",
+      "duration_min": 88,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Schliersee",
+        "dep": "07:33",
+        "arr": "08:26",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Schliersee",
+        "to": "Spitzingsattel",
+        "dep": "08:31",
+        "arr": "08:49",
+        "headsign": "Spitzingsee, Stümpflingbahn",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T08:50:00+01:00",
+       "duration_min": 89,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "07:29",
+         "arr": "08:26",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "08:31",
+         "arr": "08:49",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T07:55:00+01:00",
+       "arr": "2026-12-26T09:16:00+01:00",
+       "duration_min": 81,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77357)",
+         "from": "München Hbf",
+         "to": "Schliersee",
+         "dep": "08:02",
+         "arr": "08:56",
+         "headsign": "Schliersee",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "362",
+         "from": "Schliersee",
+         "to": "Spitzingsattel",
+         "dep": "09:01",
+         "arr": "09:15",
+         "headsign": "Spitzingsee, Stümpflingbahn",
+         "agency": "MVV-Regionalbus",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:00",
+     "expected_finish": "11:15",
+     "suggested_return": {
+      "dep": "2026-12-26T11:48:00+01:00",
+      "arr": "2026-12-26T13:39:00+01:00",
+      "duration_min": 111,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "12:00",
+        "arr": "12:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:30",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T17:48:00+01:00",
+      "arr": "2026-12-26T19:39:00+01:00",
+      "duration_min": 111,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "362",
+        "from": "Spitzingsee, Kirche",
+        "to": "Schliersee",
+        "dep": "18:00",
+        "arr": "18:22",
+        "headsign": "Schliersee Bahnhof",
+        "agency": "MVV-Regionalbus",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86786)",
+        "from": "Schliersee",
+        "to": "Donnersbergerbrücke",
+        "dep": "18:30",
+        "arr": "19:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "19:30",
+        "arr": "19:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 392,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 199,
+     "rank_score": 0.5327
+    },
+    {
+     "route": {
+      "id": "osterhofen-oberbayern-seebergkopf-bayrischzell-ecd1bf",
+      "name": "Osterhofen (Oberbayern) → Seebergkopf (1538 m) → Bayrischzell",
+      "type": "traverse",
+      "distance_km": 13.0,
+      "ascent_m": 770,
+      "descent_m": 774,
+      "max_ele_m": 1532,
+      "din_min": 345,
+      "run_min": 145,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.91,
+      "unpaved_share": 0.89,
+      "road_km": 0.82,
+      "score": 0.8589,
+      "start": "Osterhofen (Oberbayern)",
+      "start_mode": "rail",
+      "end": "Bayrischzell",
+      "end_mode": "rail",
+      "target": {
+       "name": "Seebergkopf",
+       "kind": "peak",
+       "ele": 1538
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.827,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.1,
+      "precip_prob_max": 38,
+      "gust_max_kmh": 8,
+      "cloud_mean": 99,
+      "temp_min": 2,
+      "temp_max": 8,
+      "freezing_level_min_m": 2250,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:22:00+01:00",
+      "arr": "2026-12-26T08:53:00+01:00",
+      "duration_min": 91,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S2",
+        "from": "Hauptbahnhof (U, Tram)",
+        "to": "Donnersbergerbrücke",
+        "dep": "07:28",
+        "arr": "07:31",
+        "headsign": "Petershausen",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77355)",
+        "from": "Donnersbergerbrücke",
+        "to": "Osterhofen (Oberbay)",
+        "dep": "07:33",
+        "arr": "08:52",
+        "headsign": "Bayrischzell",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T07:21:00+01:00",
+       "arr": "2026-12-26T08:53:00+01:00",
+       "duration_min": 92,
+       "transfers": 0,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77355)",
+         "from": "München Hbf",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "07:29",
+         "arr": "08:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T08:22:00+01:00",
+       "arr": "2026-12-26T09:53:00+01:00",
+       "duration_min": 91,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "SUBURBAN",
+         "line": "S2",
+         "from": "Hauptbahnhof (U, Tram)",
+         "to": "Donnersbergerbrücke",
+         "dep": "08:28",
+         "arr": "08:31",
+         "headsign": "Petershausen",
+         "agency": "DB Regio AG S-Bahn München",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB55 (77359)",
+         "from": "Donnersbergerbrücke",
+         "to": "Osterhofen (Oberbay)",
+         "dep": "08:33",
+         "arr": "09:52",
+         "headsign": "Bayrischzell",
+         "agency": "Bayerische Regiobahn",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:03",
+     "expected_finish": "11:42",
+     "suggested_return": {
+      "dep": "2026-12-26T12:02:00+01:00",
+      "arr": "2026-12-26T13:39:00+01:00",
+      "duration_min": 97,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (77380)",
+        "from": "Bayrischzell",
+        "to": "Donnersbergerbrücke",
+        "dep": "12:03",
+        "arr": "13:28",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "S8",
+        "from": "Donnersbergerbrücke",
+        "to": "Hauptbahnhof (U, Tram)",
+        "dep": "13:30",
+        "arr": "13:33",
+        "headsign": "Flughafen München",
+        "agency": "DB Regio AG S-Bahn München",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T20:31:00+01:00",
+      "arr": "2026-12-26T22:05:00+01:00",
+      "duration_min": 94,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB55 (86792)",
+        "from": "Bayrischzell",
+        "to": "München Hbf",
+        "dep": "20:32",
+        "arr": "21:57",
+        "headsign": "München Hbf",
+        "agency": "Bayerische Regiobahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 528,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 188,
+     "rank_score": 0.5123
+    }
+   ],
+   "fallbacks": [
+    {
+     "route": {
+      "id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+      "name": "Oberammergau → Döttenbichl (877 m) → Linderhof, Schloß",
+      "type": "traverse",
+      "distance_km": 13.2,
+      "ascent_m": 360,
+      "descent_m": 252,
+      "max_ele_m": 1052,
+      "din_min": 250,
+      "run_min": 118,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.65,
+      "unpaved_share": 0.86,
+      "road_km": 1.46,
+      "score": 0.7294,
+      "start": "Oberammergau",
+      "start_mode": "rail",
+      "end": "Linderhof, Schloß",
+      "end_mode": "bus",
+      "target": {
+       "name": "Döttenbichl",
+       "kind": "peak",
+       "ele": 877
+      }
+     },
+     "kind": "fallback",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.904,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.0,
+      "precip_prob_max": 5,
+      "gust_max_kmh": 11,
+      "cloud_mean": 64,
+      "temp_min": 6,
+      "temp_max": 10,
+      "freezing_level_min_m": 3570,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-26T07:25:00+01:00",
+      "arr": "2026-12-26T09:20:00+01:00",
+      "duration_min": 115,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Murnau",
+        "dep": "07:32",
+        "arr": "08:31",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB63 (59561)",
+        "from": "Murnau",
+        "to": "Oberammergau",
+        "dep": "08:42",
+        "arr": "09:19",
+        "headsign": "Oberammergau",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-26T08:25:00+01:00",
+       "arr": "2026-12-26T10:20:00+01:00",
+       "duration_min": 115,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB60 (5512)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "08:32",
+         "arr": "09:27",
+         "headsign": "Pfronten-Steinach",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59563)",
+         "from": "Murnau",
+         "to": "Oberammergau",
+         "dep": "09:42",
+         "arr": "10:19",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-26T09:25:00+01:00",
+       "arr": "2026-12-26T11:20:00+01:00",
+       "duration_min": 115,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "09:32",
+         "arr": "10:27",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59565)",
+         "from": "Murnau",
+         "to": "Oberammergau",
+         "dep": "10:42",
+         "arr": "11:19",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:30",
+     "expected_finish": "14:17",
+     "suggested_return": {
+      "dep": "2026-12-26T15:05:00+01:00",
+      "arr": "2026-12-26T17:33:00+01:00",
+      "duration_min": 148,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "316",
+        "from": "Linderhof, Schloss",
+        "to": "Ettal, Klostergasthof",
+        "dep": "15:06",
+        "arr": "15:26",
+        "headsign": "Oberammergau",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "326",
+        "from": "Ettal, Klostergasthof",
+        "to": "Oberau",
+        "dep": "15:55",
+        "arr": "16:05",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59476)",
+        "from": "Oberau",
+        "to": "München Hbf",
+        "dep": "16:15",
+        "arr": "17:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-26T15:05:00+01:00",
+      "arr": "2026-12-26T17:33:00+01:00",
+      "duration_min": 148,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "316",
+        "from": "Linderhof, Schloss",
+        "to": "Ettal, Klostergasthof",
+        "dep": "15:06",
+        "arr": "15:26",
+        "headsign": "Oberammergau",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "326",
+        "from": "Ettal, Klostergasthof",
+        "to": "Oberau",
+        "dep": "15:55",
+        "arr": "16:05",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59476)",
+        "from": "Oberau",
+        "to": "München Hbf",
+        "dep": "16:15",
+        "arr": "17:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 47,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 263,
+     "rank_score": 0.4339
+    }
+   ]
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "weekday": "sunday",
+   "hikes": [
+    {
+     "route": {
+      "id": "untergrainau-hollentaleingangshutte-hammersbach-3d64e1",
+      "name": "Untergrainau → Höllentaleingangshütte (1045 m) → Hammersbach",
+      "type": "traverse",
+      "distance_km": 8.9,
+      "ascent_m": 453,
+      "descent_m": 424,
+      "max_ele_m": 1116,
+      "din_min": 208,
+      "run_min": 94,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.73,
+      "unpaved_share": 0.84,
+      "road_km": 1.15,
+      "score": 0.673,
+      "start": "Untergrainau",
+      "start_mode": "rail",
+      "end": "Hammersbach",
+      "end_mode": "rail",
+      "target": {
+       "name": "Höllentaleingangshütte",
+       "kind": "hut",
+       "ele": 1045
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.451,
+      "flags": [
+       "1.6 mm rain"
+      ],
+      "storm": false,
+      "precip_mm": 1.6,
+      "precip_prob_max": 57,
+      "gust_max_kmh": 19,
+      "cloud_mean": 99,
+      "temp_min": 0,
+      "temp_max": 4,
+      "freezing_level_min_m": 1330,
+      "snow_depth_top_m": 0.01
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:06:00+01:00",
+      "arr": "2026-12-27T08:35:00+01:00",
+      "duration_min": 89,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RE62 (5536)",
+        "from": "München Hbf",
+        "to": "Untergrainau",
+        "dep": "07:13",
+        "arr": "08:34",
+        "headsign": "Lermoos",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T07:25:00+01:00",
+       "arr": "2026-12-27T09:24:00+01:00",
+       "duration_min": 119,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5411)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "07:32",
+         "arr": "08:56",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "315",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Untergrainau",
+         "dep": "09:07",
+         "arr": "09:23",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T08:25:00+01:00",
+       "arr": "2026-12-27T10:12:00+01:00",
+       "duration_min": 107,
+       "transfers": 0,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB60 (5512)",
+         "from": "München Hbf",
+         "to": "Untergrainau",
+         "dep": "08:32",
+         "arr": "10:11",
+         "headsign": "Pfronten-Steinach",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:45",
+     "expected_finish": "12:44",
+     "suggested_return": {
+      "dep": "2026-12-27T13:32:00+01:00",
+      "arr": "2026-12-27T15:33:00+01:00",
+      "duration_min": 121,
+      "transfers": 1,
+      "covered_by_dticket": false,
+      "issues": [
+       "RB64 (1015) not covered by the Deutschlandticket"
+      ],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB64 (1015)",
+        "from": "Hammersbach",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "13:33",
+        "arr": "13:50",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "Bayerische Zugspitzbahn",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5416)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "14:07",
+        "arr": "15:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T19:30:00+01:00",
+      "arr": "2026-12-27T21:33:00+01:00",
+      "duration_min": 123,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "315",
+        "from": "Hammersbach",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:34",
+        "arr": "19:56",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 405,
+     "covered_by_dticket": false,
+     "transit_issues": [
+      "RB64 (1015) not covered by the Deutschlandticket"
+     ],
+     "travel_min_total": 210,
+     "rank_score": 0.1828
+    },
+    {
+     "route": {
+      "id": "bichl-schluchtenblick-klais-e700e3",
+      "name": "Bichl → 'Schluchtenblick' (1007 m) → Klais",
+      "type": "traverse",
+      "distance_km": 11.4,
+      "ascent_m": 422,
+      "descent_m": 385,
+      "max_ele_m": 1007,
+      "din_min": 236,
+      "run_min": 109,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.85,
+      "unpaved_share": 0.91,
+      "road_km": 1.24,
+      "score": 0.7083,
+      "start": "Bichl",
+      "start_mode": "bus",
+      "end": "Klais",
+      "end_mode": "rail",
+      "target": {
+       "name": "'Schluchtenblick'",
+       "kind": "viewpoint",
+       "ele": 1007
+      }
+     },
+     "kind": "hike",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.05,
+      "flags": [
+       "4.4 mm rain",
+       "freezing level 1050 m, near or below the top"
+      ],
+      "storm": false,
+      "precip_mm": 4.4,
+      "precip_prob_max": 68,
+      "gust_max_kmh": 23,
+      "cloud_mean": 100,
+      "temp_min": 0,
+      "temp_max": 4,
+      "freezing_level_min_m": 1050,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:25:00+01:00",
+      "arr": "2026-12-27T09:52:00+01:00",
+      "duration_min": 147,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Mittenwald",
+        "dep": "07:32",
+        "arr": "09:27",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Mittenwald",
+        "to": "Wallgau, Bichl",
+        "dep": "09:30",
+        "arr": "09:51",
+        "headsign": "Kochel",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T07:52:00+01:00",
+       "arr": "2026-12-27T09:53:00+01:00",
+       "duration_min": 121,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Wallgau, Bichl",
+         "dep": "09:18",
+         "arr": "09:52",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T08:08:00+01:00",
+       "arr": "2026-12-27T10:22:00+01:00",
+       "duration_min": 134,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RE61 (4693)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "08:13",
+         "arr": "09:40",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Wallgau, Flößer-/Schöttlstraße",
+         "dep": "09:59",
+         "arr": "10:13",
+         "headsign": "Wallgau, Flößer-/Schöttlstraße",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:02",
+     "expected_finish": "14:33",
+     "suggested_return": {
+      "dep": "2026-12-27T15:10:00+01:00",
+      "arr": "2026-12-27T16:55:00+01:00",
+      "duration_min": 105,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RE61 (4690)",
+        "from": "Klais",
+        "to": "München Hbf",
+        "dep": "15:11",
+        "arr": "16:48",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T19:42:00+01:00",
+      "arr": "2026-12-27T21:33:00+01:00",
+      "duration_min": 111,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S6",
+        "from": "Klais",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:43",
+        "arr": "19:57",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 308,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 252,
+     "rank_score": 0.0209
+    }
+   ],
+   "runs": [
+    {
+     "route": {
+      "id": "garmisch-partenkirchen-kainzenbad-wamberg-schlo-elmau-a8f664",
+      "name": "Garmisch-Partenkirchen Kainzenbad → Wamberg (1307 m) → Schloß Elmau",
+      "type": "traverse",
+      "distance_km": 12.7,
+      "ascent_m": 709,
+      "descent_m": 446,
+      "max_ele_m": 1312,
+      "din_min": 290,
+      "run_min": 139,
+      "max_sac": 1,
+      "t3_km": 0.0,
+      "marked_share": 0.6,
+      "unpaved_share": 0.88,
+      "road_km": 1.25,
+      "score": 0.792,
+      "start": "Garmisch-Partenkirchen Kainzenbad",
+      "start_mode": "rail",
+      "end": "Schloß Elmau",
+      "end_mode": "bus",
+      "target": {
+       "name": "Wamberg",
+       "kind": "peak",
+       "ele": 1307
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.651,
+      "flags": [],
+      "storm": false,
+      "precip_mm": 0.8,
+      "precip_prob_max": 41,
+      "gust_max_kmh": 23,
+      "cloud_mean": 100,
+      "temp_min": 1,
+      "temp_max": 5,
+      "freezing_level_min_m": 1440,
+      "snow_depth_top_m": 0.02
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:06:00+01:00",
+      "arr": "2026-12-27T09:02:00+01:00",
+      "duration_min": 116,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RE61 (4691)",
+        "from": "München Hbf",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "07:13",
+        "arr": "08:24",
+        "headsign": "Mittenwald",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "322",
+        "from": "Garmisch-Partenkirchen",
+        "to": "Partenkirchen, Skistadion",
+        "dep": "08:47",
+        "arr": "08:59",
+        "headsign": "Partenkirchen, Klinikum",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T07:25:00+01:00",
+       "arr": "2026-12-27T09:49:00+01:00",
+       "duration_min": 144,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5411)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "07:32",
+         "arr": "09:18",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Klais, Fußgängerunterführung",
+         "to": "Partenkirchen, Alpenstraße",
+         "dep": "09:30",
+         "arr": "09:40",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T08:25:00+01:00",
+       "arr": "2026-12-27T10:17:00+01:00",
+       "duration_min": 112,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB60 (5512)",
+         "from": "München Hbf",
+         "to": "Garmisch-Partenkirchen",
+         "dep": "08:32",
+         "arr": "09:55",
+         "headsign": "Pfronten-Steinach",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "322",
+         "from": "Garmisch-Partenkirchen",
+         "to": "Partenkirchen, Skistadion",
+         "dep": "10:02",
+         "arr": "10:14",
+         "headsign": "Partenkirchen, Klinikum",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:12",
+     "expected_finish": "11:44",
+     "suggested_return": {
+      "dep": "2026-12-27T14:59:00+01:00",
+      "arr": "2026-12-27T16:55:00+01:00",
+      "duration_min": 116,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "994",
+        "from": "Schloss Elmau",
+        "to": "Klais",
+        "dep": "15:00",
+        "arr": "15:09",
+        "headsign": "Wallgau, Flößer-/Schöttlstraße",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RE61 (4690)",
+        "from": "Klais",
+        "to": "München Hbf",
+        "dep": "15:11",
+        "arr": "16:48",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T15:49:00+01:00",
+      "arr": "2026-12-27T18:06:00+01:00",
+      "duration_min": 137,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "994",
+        "from": "Schloss Elmau",
+        "to": "Klais",
+        "dep": "15:50",
+        "arr": "15:59",
+        "headsign": "Mittenwald",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RE61 (4692)",
+        "from": "Klais",
+        "to": "München Hbf",
+        "dep": "16:11",
+        "arr": "17:59",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 244,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 232,
+     "rank_score": 0.3623
+    },
+    {
+     "route": {
+      "id": "bichl-schluchtenblick-klais-e700e3",
+      "name": "Bichl → 'Schluchtenblick' (1007 m) → Klais",
+      "type": "traverse",
+      "distance_km": 11.4,
+      "ascent_m": 422,
+      "descent_m": 385,
+      "max_ele_m": 1007,
+      "din_min": 236,
+      "run_min": 109,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.85,
+      "unpaved_share": 0.91,
+      "road_km": 1.24,
+      "score": 0.7083,
+      "start": "Bichl",
+      "start_mode": "bus",
+      "end": "Klais",
+      "end_mode": "rail",
+      "target": {
+       "name": "'Schluchtenblick'",
+       "kind": "viewpoint",
+       "ele": 1007
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.35,
+      "flags": [
+       "2.4 mm rain"
+      ],
+      "storm": false,
+      "precip_mm": 2.4,
+      "precip_prob_max": 55,
+      "gust_max_kmh": 19,
+      "cloud_mean": 100,
+      "temp_min": 1,
+      "temp_max": 4,
+      "freezing_level_min_m": 1260,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:25:00+01:00",
+      "arr": "2026-12-27T09:52:00+01:00",
+      "duration_min": 147,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Mittenwald",
+        "dep": "07:32",
+        "arr": "09:27",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "328",
+        "from": "Mittenwald",
+        "to": "Wallgau, Bichl",
+        "dep": "09:30",
+        "arr": "09:51",
+        "headsign": "Kochel",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T07:52:00+01:00",
+       "arr": "2026-12-27T09:53:00+01:00",
+       "duration_min": 121,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB66 (59609)",
+         "from": "München Hbf",
+         "to": "Kochel",
+         "dep": "07:59",
+         "arr": "09:08",
+         "headsign": "Kochel",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "328",
+         "from": "Kochel",
+         "to": "Wallgau, Bichl",
+         "dep": "09:18",
+         "arr": "09:52",
+         "headsign": "Garmisch-Partenkirchen",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T08:08:00+01:00",
+       "arr": "2026-12-27T10:22:00+01:00",
+       "duration_min": 134,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RE61 (4693)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "08:13",
+         "arr": "09:40",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Wallgau, Flößer-/Schöttlstraße",
+         "dep": "09:59",
+         "arr": "10:13",
+         "headsign": "Wallgau, Flößer-/Schöttlstraße",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:02",
+     "expected_finish": "12:01",
+     "suggested_return": {
+      "dep": "2026-12-27T12:42:00+01:00",
+      "arr": "2026-12-27T14:33:00+01:00",
+      "duration_min": 111,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5414)",
+        "from": "Klais",
+        "to": "München Hbf",
+        "dep": "12:43",
+        "arr": "14:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T19:42:00+01:00",
+      "arr": "2026-12-27T21:33:00+01:00",
+      "duration_min": 111,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S6",
+        "from": "Klais",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:43",
+        "arr": "19:57",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 460,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 258,
+     "rank_score": 0.159
+    },
+    {
+     "route": {
+      "id": "schlo-elmau-voller-durchblick-klais-37d24e",
+      "name": "Schloß Elmau → Voller Durchblick (1018 m) → Klais",
+      "type": "traverse",
+      "distance_km": 14.9,
+      "ascent_m": 558,
+      "descent_m": 615,
+      "max_ele_m": 1255,
+      "din_min": 316,
+      "run_min": 143,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.86,
+      "unpaved_share": 0.86,
+      "road_km": 1.14,
+      "score": 0.7922,
+      "start": "Schloß Elmau",
+      "start_mode": "bus",
+      "end": "Klais",
+      "end_mode": "rail",
+      "target": {
+       "name": "Voller Durchblick",
+       "kind": "viewpoint",
+       "ele": 1018
+      }
+     },
+     "kind": "run",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.175,
+      "flags": [
+       "1.5 mm rain",
+       "freezing level 1310 m, near or below the top"
+      ],
+      "storm": false,
+      "precip_mm": 1.5,
+      "precip_prob_max": 55,
+      "gust_max_kmh": 20,
+      "cloud_mean": 100,
+      "temp_min": 0,
+      "temp_max": 4,
+      "freezing_level_min_m": 1310,
+      "snow_depth_top_m": 0.04
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:25:00+01:00",
+      "arr": "2026-12-27T09:50:00+01:00",
+      "duration_min": 145,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Klais",
+        "dep": "07:32",
+        "arr": "09:18",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "994",
+        "from": "Klais",
+        "to": "Schloss Elmau",
+        "dep": "09:40",
+        "arr": "09:49",
+        "headsign": "Wallgau, Flößer-/Schöttlstraße",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T08:25:00+01:00",
+       "arr": "2026-12-27T10:39:00+01:00",
+       "duration_min": 134,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5413)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "08:32",
+         "arr": "10:15",
+         "headsign": "Mittenwald",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Schloss Elmau",
+         "dep": "10:29",
+         "arr": "10:38",
+         "headsign": "Mittenwald",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T13:25:00+01:00",
+       "arr": "2026-12-27T15:49:00+01:00",
+       "duration_min": 144,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5423)",
+         "from": "München Hbf",
+         "to": "Klais",
+         "dep": "13:32",
+         "arr": "15:15",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "BUS",
+         "line": "994",
+         "from": "Klais",
+         "to": "Schloss Elmau",
+         "dep": "15:39",
+         "arr": "15:48",
+         "headsign": "Mittenwald",
+         "agency": "eigenwirtschaftliche Buslinien im MVV",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "10:00",
+     "expected_finish": "12:37",
+     "suggested_return": {
+      "dep": "2026-12-27T13:42:00+01:00",
+      "arr": "2026-12-27T15:33:00+01:00",
+      "duration_min": 111,
+      "transfers": 0,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5416)",
+        "from": "Klais",
+        "to": "München Hbf",
+        "dep": "13:43",
+        "arr": "15:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T19:42:00+01:00",
+      "arr": "2026-12-27T21:33:00+01:00",
+      "duration_min": 111,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "SUBURBAN",
+        "line": "S6",
+        "from": "Klais",
+        "to": "Garmisch-Partenkirchen",
+        "dep": "19:43",
+        "arr": "19:57",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Garmisch-Partenkirchen",
+        "to": "München Hbf",
+        "dep": "20:07",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 424,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 256,
+     "rank_score": 0.1174
+    }
+   ],
+   "fallbacks": [
+    {
+     "route": {
+      "id": "seeleiten-berggeist-hocheck-seeleiten-berggeist-5d8214",
+      "name": "Hocheck (737 m), loop from Seeleiten-Berggeist",
+      "type": "loop",
+      "distance_km": 11.8,
+      "ascent_m": 430,
+      "descent_m": 425,
+      "max_ele_m": 749,
+      "din_min": 246,
+      "run_min": 113,
+      "max_sac": 1,
+      "t3_km": 0.0,
+      "marked_share": 0.66,
+      "unpaved_share": 0.93,
+      "road_km": 0.26,
+      "score": 0.6902,
+      "start": "Seeleiten-Berggeist",
+      "start_mode": "rail",
+      "end": "Seeleiten-Berggeist",
+      "end_mode": "rail",
+      "target": {
+       "name": "Hocheck",
+       "kind": "peak",
+       "ele": 737
+      }
+     },
+     "kind": "fallback",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.224,
+      "flags": [
+       "2.4 mm rain",
+       "gusts 77 km/h at the top"
+      ],
+      "storm": false,
+      "precip_mm": 2.4,
+      "precip_prob_max": 65,
+      "gust_max_kmh": 77,
+      "cloud_mean": 99,
+      "temp_min": 2,
+      "temp_max": 7,
+      "freezing_level_min_m": 1070,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:25:00+01:00",
+      "arr": "2026-12-27T08:49:00+01:00",
+      "duration_min": 84,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Murnau",
+        "dep": "07:32",
+        "arr": "08:31",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB63 (59561)",
+        "from": "Murnau",
+        "to": "Seeleiten-Berggeist",
+        "dep": "08:42",
+        "arr": "08:48",
+        "headsign": "Oberammergau",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T08:25:00+01:00",
+       "arr": "2026-12-27T09:49:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB60 (5512)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "08:32",
+         "arr": "09:27",
+         "headsign": "Pfronten-Steinach",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59563)",
+         "from": "Murnau",
+         "to": "Seeleiten-Berggeist",
+         "dep": "09:42",
+         "arr": "09:48",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T09:25:00+01:00",
+       "arr": "2026-12-27T10:49:00+01:00",
+       "duration_min": 84,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "09:32",
+         "arr": "10:27",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59565)",
+         "from": "Murnau",
+         "to": "Seeleiten-Berggeist",
+         "dep": "10:42",
+         "arr": "10:48",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "08:59",
+     "expected_finish": "13:41",
+     "suggested_return": {
+      "dep": "2026-12-27T14:02:00+01:00",
+      "arr": "2026-12-27T15:33:00+01:00",
+      "duration_min": 91,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB63 (59570)",
+        "from": "Seeleiten-Berggeist",
+        "to": "Murnau",
+        "dep": "14:03",
+        "arr": "14:11",
+        "headsign": "Murnau",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (5416)",
+        "from": "Murnau",
+        "to": "München Hbf",
+        "dep": "14:32",
+        "arr": "15:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T20:09:00+01:00",
+      "arr": "2026-12-27T21:33:00+01:00",
+      "duration_min": 84,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB63 (59582)",
+        "from": "Seeleiten-Berggeist",
+        "to": "Murnau",
+        "dep": "20:10",
+        "arr": "20:19",
+        "headsign": "Murnau",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59478)",
+        "from": "Murnau",
+        "to": "München Hbf",
+        "dep": "20:32",
+        "arr": "21:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 387,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 175,
+     "rank_score": 0.0921
+    },
+    {
+     "route": {
+      "id": "oberammergau-dottenbichl-linderhof-schlo-2e52df",
+      "name": "Oberammergau → Döttenbichl (877 m) → Linderhof, Schloß",
+      "type": "traverse",
+      "distance_km": 13.2,
+      "ascent_m": 360,
+      "descent_m": 252,
+      "max_ele_m": 1052,
+      "din_min": 250,
+      "run_min": 118,
+      "max_sac": 2,
+      "t3_km": 0.0,
+      "marked_share": 0.65,
+      "unpaved_share": 0.86,
+      "road_km": 1.46,
+      "score": 0.7294,
+      "start": "Oberammergau",
+      "start_mode": "rail",
+      "end": "Linderhof, Schloß",
+      "end_mode": "bus",
+      "target": {
+       "name": "Döttenbichl",
+       "kind": "peak",
+       "ele": 877
+      }
+     },
+     "kind": "fallback",
+     "transit_checked": true,
+     "weather": {
+      "score": 0.05,
+      "flags": [
+       "3.5 mm rain",
+       "freezing level 1000 m, near or below the top"
+      ],
+      "storm": false,
+      "precip_mm": 3.5,
+      "precip_prob_max": 70,
+      "gust_max_kmh": 46,
+      "cloud_mean": 100,
+      "temp_min": 0,
+      "temp_max": 6,
+      "freezing_level_min_m": 1000,
+      "snow_depth_top_m": 0.0
+     },
+     "outbound": {
+      "dep": "2026-12-27T07:25:00+01:00",
+      "arr": "2026-12-27T09:20:00+01:00",
+      "duration_min": 115,
+      "transfers": 1,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB6 (5411)",
+        "from": "München Hbf",
+        "to": "Murnau",
+        "dep": "07:32",
+        "arr": "08:31",
+        "headsign": "Seefeld in Tirol",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "REGIONAL_RAIL",
+        "line": "RB63 (59561)",
+        "from": "Murnau",
+        "to": "Oberammergau",
+        "dep": "08:42",
+        "arr": "09:19",
+        "headsign": "Oberammergau",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "outbound_alternatives": [
+      {
+       "dep": "2026-12-27T08:25:00+01:00",
+       "arr": "2026-12-27T10:20:00+01:00",
+       "duration_min": 115,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB60 (5512)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "08:32",
+         "arr": "09:27",
+         "headsign": "Pfronten-Steinach",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59563)",
+         "from": "Murnau",
+         "to": "Oberammergau",
+         "dep": "09:42",
+         "arr": "10:19",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      },
+      {
+       "dep": "2026-12-27T09:25:00+01:00",
+       "arr": "2026-12-27T11:20:00+01:00",
+       "duration_min": 115,
+       "transfers": 1,
+       "covered_by_dticket": true,
+       "issues": [],
+       "legs": [
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB6 (5415)",
+         "from": "München Hbf",
+         "to": "Murnau",
+         "dep": "09:32",
+         "arr": "10:27",
+         "headsign": "Seefeld in Tirol",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        },
+        {
+         "mode": "REGIONAL_RAIL",
+         "line": "RB63 (59565)",
+         "from": "Murnau",
+         "to": "Oberammergau",
+         "dep": "10:42",
+         "arr": "11:19",
+         "headsign": "Oberammergau",
+         "agency": "DB Regio AG Bayern",
+         "realtime": false,
+         "cancelled": false,
+         "alerts": []
+        }
+       ]
+      }
+     ],
+     "walk_start": "09:30",
+     "expected_finish": "14:17",
+     "suggested_return": {
+      "dep": "2026-12-27T15:05:00+01:00",
+      "arr": "2026-12-27T17:33:00+01:00",
+      "duration_min": 148,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "316",
+        "from": "Linderhof, Schloss",
+        "to": "Ettal, Klostergasthof",
+        "dep": "15:06",
+        "arr": "15:26",
+        "headsign": "Oberammergau",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "326",
+        "from": "Ettal, Klostergasthof",
+        "to": "Oberau",
+        "dep": "15:55",
+        "arr": "16:05",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59476)",
+        "from": "Oberau",
+        "to": "München Hbf",
+        "dep": "16:15",
+        "arr": "17:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "last_sensible_return": {
+      "dep": "2026-12-27T15:05:00+01:00",
+      "arr": "2026-12-27T17:33:00+01:00",
+      "duration_min": 148,
+      "transfers": 2,
+      "covered_by_dticket": true,
+      "issues": [],
+      "legs": [
+       {
+        "mode": "BUS",
+        "line": "316",
+        "from": "Linderhof, Schloss",
+        "to": "Ettal, Klostergasthof",
+        "dep": "15:06",
+        "arr": "15:26",
+        "headsign": "Oberammergau",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "BUS",
+        "line": "326",
+        "from": "Ettal, Klostergasthof",
+        "to": "Oberau",
+        "dep": "15:55",
+        "arr": "16:05",
+        "headsign": "Garmisch-Partenkirchen",
+        "agency": "eigenwirtschaftliche Buslinien im MVV",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       },
+       {
+        "mode": "SUBURBAN",
+        "line": "RB6 (59476)",
+        "from": "Oberau",
+        "to": "München Hbf",
+        "dep": "16:15",
+        "arr": "17:26",
+        "headsign": "München Hbf",
+        "agency": "DB Regio AG Bayern",
+        "realtime": false,
+        "cancelled": false,
+        "alerts": []
+       }
+      ]
+     },
+     "buffer_min": 47,
+     "covered_by_dticket": true,
+     "transit_issues": [],
+     "travel_min_total": 263,
+     "rank_score": 0.029
+    }
+   ]
+  }
+ },
+ "notes": []
+}
